@@ -3,7 +3,7 @@
   "generated_at": 1795350920.7603812,
   "detected_at": 1795434601.718528,
   "health_checked_at": 1795436170.3573568,
-  "last_attempt_at": 1795982219.9095006,
+  "last_attempt_at": 1795984069.0195355,
   "last_attempt": "playback_or_recent_input",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -212,27 +212,6 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1795394860.5447974
-      }
-    },
-    {
-      "name": "麒麟资源",
-      "urls": [
-        "https://www.qilinzyz.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "resource_page",
-      "origin_ids": [
-        20,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795378317.7638288,
-      "status": "api_failed",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
       }
     },
     {
@@ -1156,9 +1135,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 12,
+    "brands": 11,
     "api_hints": 8,
-    "pending_brands": 645,
+    "pending_brands": 646,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
