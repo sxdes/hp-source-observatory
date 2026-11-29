@@ -3,7 +3,7 @@
   "generated_at": 1795350920.7603812,
   "detected_at": 1795434601.718528,
   "health_checked_at": 1795436170.3573568,
-  "last_attempt_at": 1795928929.9254017,
+  "last_attempt_at": 1795930750.0869634,
   "last_attempt": "playback_or_recent_input",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -270,47 +270,6 @@
       ],
       "disabled": false,
       "checked_at": 1795329192.3008118,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "SA视频",
-      "urls": [
-        "https://www.lsjys11.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21
-      ],
-      "disabled": false,
-      "checked_at": 1795325573.4693203,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "剧踪影院",
-      "urls": [
-        "https://www.juzong01.me/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1795325579.0620158,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1300,9 +1259,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 19,
+    "brands": 17,
     "api_hints": 8,
-    "pending_brands": 638,
+    "pending_brands": 640,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
