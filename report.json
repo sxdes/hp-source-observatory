@@ -3,188 +3,11 @@
   "generated_at": 1795350920.7603812,
   "detected_at": 1795434601.718528,
   "health_checked_at": 1795436170.3573568,
-  "last_attempt_at": 1796037312.1279309,
+  "last_attempt_at": 1796039169.5031798,
   "last_attempt": "playback_or_recent_input",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
-  "sources": [
-    {
-      "name": "360",
-      "urls": [
-        "https://360zy.com/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        16,
-        28,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795183303.9048328,
-      "status": "api_readable",
-      "playback": {
-        "stage": "sample_incomplete",
-        "checked_at": 1795434601.718528
-      }
-    },
-    {
-      "name": "无尽",
-      "urls": [
-        "https://api.wujinapi.me/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        5,
-        9,
-        14,
-        16,
-        20,
-        28,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795434337.4961686,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "最大",
-      "urls": [
-        "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        1,
-        4,
-        5,
-        8,
-        3,
-        28,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795156506.794159,
-      "status": "api_readable",
-      "playback": {
-        "stage": "sequence_gaps",
-        "checked_at": 1795434601.718528
-      }
-    },
-    {
-      "name": "滴滴资源",
-      "urls": [
-        "https://api.ddapi.cc/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        34
-      ],
-      "disabled": false,
-      "checked_at": 1795434334.652847,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "红牛",
-      "urls": [
-        "http://hongniuzy2.com/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        5,
-        9,
-        16,
-        28,
-        30,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795156512.7717724,
-      "status": "api_readable",
-      "playback": {
-        "stage": "sequence_gaps",
-        "checked_at": 1795434601.718528
-      }
-    },
-    {
-      "name": "影夕视频",
-      "urls": [
-        "https://yingxivod.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21
-      ],
-      "disabled": false,
-      "checked_at": 1795434342.1523523,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "豆花电影网",
-      "urls": [
-        "https://dhvideo.cc/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1795434340.506427,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    }
-  ],
+  "sources": [],
   "inputs": [
     {
       "id": 1,
@@ -940,7 +763,7 @@
       "segments": 2,
       "segments_fast": true,
       "decode": "not_tested",
-      "same_media_as": "红牛",
+      "same_media_as": null,
       "checked_at": 1795174864.801205,
       "stable": false
     },
@@ -954,7 +777,7 @@
       "segments": 2,
       "segments_fast": true,
       "decode": "not_tested",
-      "same_media_as": "红牛",
+      "same_media_as": null,
       "checked_at": 1795174864.801205,
       "stable": false
     }
@@ -1043,9 +866,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 7,
-    "api_hints": 5,
-    "pending_brands": 650,
+    "brands": 0,
+    "api_hints": 0,
+    "pending_brands": 657,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
