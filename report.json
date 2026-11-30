@@ -3,7 +3,7 @@
   "generated_at": 1795350920.7603812,
   "detected_at": 1795434601.718528,
   "health_checked_at": 1795436170.3573568,
-  "last_attempt_at": 1795996865.7783844,
+  "last_attempt_at": 1795998691.6819756,
   "last_attempt": "playback_or_recent_input",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -32,26 +32,6 @@
       "playback": {
         "stage": "sample_incomplete",
         "checked_at": 1795434601.718528
-      }
-    },
-    {
-      "name": "AV-老色逼资源",
-      "urls": [
-        "https://apilsbzy1.com/api.php/provide/vod"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        32
-      ],
-      "disabled": false,
-      "checked_at": 1795392720.6210375,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
       }
     },
     {
@@ -135,27 +115,6 @@
       }
     },
     {
-      "name": "爱奇艺资源站",
-      "urls": [
-        "https://iqiyizyapi.com/api.php/provide/vod"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1795392717.7206788,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
-      }
-    },
-    {
       "name": "红牛",
       "urls": [
         "http://hongniuzy2.com/api.php/provide/vod/"
@@ -182,27 +141,6 @@
       "playback": {
         "stage": "sequence_gaps",
         "checked_at": 1795434601.718528
-      }
-    },
-    {
-      "name": "开心影院",
-      "urls": [
-        "https://www.kxyy1.cc/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1795392726.8441532,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
       }
     },
     {
@@ -1105,9 +1043,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 10,
-    "api_hints": 7,
-    "pending_brands": 647,
+    "brands": 7,
+    "api_hints": 5,
+    "pending_brands": 650,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
