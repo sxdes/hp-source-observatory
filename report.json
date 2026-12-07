@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796680465.149086,
-  "health_checked_at": 1796681662.0243037,
-  "last_attempt_at": 1796680432.9981434,
-  "last_attempt": "completed",
+  "health_checked_at": 1796683448.382697,
+  "last_attempt_at": 1796682280.4260163,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -61,11 +61,111 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1795156506.794159,
+      "checked_at": 1796683435.3362699,
       "status": "api_readable",
       "playback": {
         "stage": "decoded_sample",
         "checked_at": 1796680432.9981434
+      }
+    },
+    {
+      "name": "牛牛",
+      "urls": [
+        "https://api.niuniuzy.me/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        28,
+        32,
+        33,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796683437.062308,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "红牛",
+      "urls": [
+        "http://hongniuzy2.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        9,
+        16,
+        28,
+        30,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796683439.2149506,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "豪华",
+      "urls": [
+        "https://haohuazy.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796683432.3844702,
+      "status": "api_readable",
+      "playback": {
+        "stage": "shared_sample",
+        "checked_at": 1795174864.801205
+      }
+    },
+    {
+      "name": "鸭鸭",
+      "urls": [
+        "https://cj.yayazy.net/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796683442.4526227,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
       }
     },
     {
@@ -156,6 +256,28 @@
       "disabled": false,
       "checked_at": 1796667139.5986128,
       "status": "publication_verified",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "七五网",
+      "urls": [
+        "https://www.qmp4.com/"
+      ],
+      "publication_urls": [
+        "https://www.qn63.com/"
+      ],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        22
+      ],
+      "disabled": false,
+      "checked_at": 1796683444.8623798,
+      "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
         "checked_at": null
@@ -615,7 +737,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156024.6942928
+      "checked_at": 1796683445.8115864
     },
     {
       "id": 23,
@@ -1003,7 +1125,7 @@
       "segments": 2,
       "segments_fast": true,
       "decode": "not_tested",
-      "same_media_as": null,
+      "same_media_as": "红牛",
       "checked_at": 1795174864.801205,
       "stable": false
     },
@@ -1017,7 +1139,7 @@
       "segments": 2,
       "segments_fast": true,
       "decode": "not_tested",
-      "same_media_as": null,
+      "same_media_as": "红牛",
       "checked_at": 1795174864.801205,
       "stable": false
     }
@@ -1106,9 +1228,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 11,
-    "api_hints": 5,
-    "pending_brands": 646,
+    "brands": 16,
+    "api_hints": 9,
+    "pending_brands": 641,
     "health_tested": 658,
     "playable_samples": 1,
     "stable_sources": 0
