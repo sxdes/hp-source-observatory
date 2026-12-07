@@ -1,13 +1,73 @@
 {
   "schema": 1,
   "generated_at": 1795350920.7603812,
-  "detected_at": 1795434601.718528,
+  "detected_at": 1796636365.158364,
   "health_checked_at": 1796623674.1073494,
-  "last_attempt_at": 1796634487.6862497,
-  "last_attempt": "playback_or_recent_input",
+  "last_attempt_at": 1796636343.8577979,
+  "last_attempt": "completed",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
+    {
+      "name": "无尽",
+      "urls": [
+        "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        9,
+        14,
+        16,
+        20,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1795434337.4961686,
+      "status": "api_readable",
+      "playback": {
+        "stage": "segments_slow",
+        "checked_at": 1796636365.158364
+      }
+    },
+    {
+      "name": "最大",
+      "urls": [
+        "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        1,
+        4,
+        5,
+        8,
+        3,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1795156506.794159,
+      "status": "api_readable",
+      "playback": {
+        "stage": "sequence_gaps",
+        "checked_at": 1796636365.158364
+      }
+    },
     {
       "name": "优质",
       "urls": [
@@ -699,8 +759,8 @@
   ],
   "tests": [
     {
-      "name": "红牛",
-      "identity": true,
+      "name": "闪电",
+      "identity": false,
       "coverage": "not_tested",
       "encryption": "unknown",
       "complete_sequence": false,
@@ -709,7 +769,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1795434601.718528,
+      "checked_at": 1796636365.158364,
       "stable": false
     },
     {
@@ -723,7 +783,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1795434601.718528,
+      "checked_at": 1796636365.158364,
       "stable": false
     },
     {
@@ -733,13 +793,30 @@
       "encryption": "unknown",
       "complete_sequence": false,
       "missing": [
-        8
+        8,
+        17,
+        19,
+        24
       ],
       "segments": 0,
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1795434601.718528,
+      "checked_at": 1796636365.158364,
+      "stable": false
+    },
+    {
+      "name": "无尽",
+      "identity": true,
+      "coverage": "sampled",
+      "encryption": "none",
+      "complete_sequence": true,
+      "missing": [],
+      "segments": 2,
+      "segments_fast": false,
+      "decode": "not_tested",
+      "same_media_as": null,
+      "checked_at": 1796636365.158364,
       "stable": false
     },
     {
@@ -753,35 +830,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1795434601.718528,
-      "stable": false
-    },
-    {
-      "name": "闪电",
-      "identity": false,
-      "coverage": "not_tested",
-      "encryption": "unknown",
-      "complete_sequence": false,
-      "missing": [],
-      "segments": 0,
-      "segments_fast": false,
-      "decode": "not_tested",
-      "same_media_as": null,
-      "checked_at": 1795434601.718528,
-      "stable": false
-    },
-    {
-      "name": "360",
-      "identity": true,
-      "coverage": "probe_failed",
-      "encryption": "unknown",
-      "complete_sequence": true,
-      "missing": [],
-      "segments": 0,
-      "segments_fast": false,
-      "decode": "not_tested",
-      "same_media_as": null,
-      "checked_at": 1795434601.718528,
+      "checked_at": 1796636365.158364,
       "stable": false
     },
     {
@@ -897,9 +946,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 1,
-    "api_hints": 0,
-    "pending_brands": 656,
+    "brands": 3,
+    "api_hints": 2,
+    "pending_brands": 654,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
