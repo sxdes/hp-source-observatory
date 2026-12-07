@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796636365.158364,
-  "health_checked_at": 1796638173.3188708,
-  "last_attempt_at": 1796638156.2314007,
+  "health_checked_at": 1796639978.4669552,
+  "last_attempt_at": 1796640015.3258345,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -93,6 +93,27 @@
       "disabled": false,
       "checked_at": 1795183289.969121,
       "status": "publication_verified",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "注视影视",
+      "urls": [
+        "https://gaze.red/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796639975.0910878,
+      "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
         "checked_at": null
@@ -946,9 +967,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 3,
+    "brands": 4,
     "api_hints": 2,
-    "pending_brands": 654,
+    "pending_brands": 653,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
