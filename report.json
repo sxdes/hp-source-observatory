@@ -2,12 +2,43 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1795434601.718528,
-  "health_checked_at": 1795436170.3573568,
-  "last_attempt_at": 1796621573.334582,
+  "health_checked_at": 1796623674.1073494,
+  "last_attempt_at": 1796623433.7323897,
   "last_attempt": "playback_or_recent_input",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
-  "sources": [],
+  "sources": [
+    {
+      "name": "优质",
+      "urls": [
+        "https://www.1080zyk15.com/"
+      ],
+      "publication_urls": [
+        "https://yzzy.tv/"
+      ],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "publication_page",
+      "origin_ids": [
+        2,
+        16,
+        19,
+        28,
+        30,
+        32,
+        34,
+        41,
+        1
+      ],
+      "disabled": false,
+      "checked_at": 1795183289.969121,
+      "status": "publication_verified",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    }
+  ],
   "inputs": [
     {
       "id": 1,
@@ -279,7 +310,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795150860.7562954
+      "checked_at": 1796623674.1115596
     },
     {
       "id": 18,
@@ -295,7 +326,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795150860.7562954
+      "checked_at": 1796623674.1115596
     },
     {
       "id": 19,
@@ -311,7 +342,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795153304.705177
+      "checked_at": 1796623674.1115596
     },
     {
       "id": 20,
@@ -866,9 +897,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 0,
+    "brands": 1,
     "api_hints": 0,
-    "pending_brands": 657,
+    "pending_brands": 656,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
