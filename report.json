@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796680465.149086,
-  "health_checked_at": 1796685253.7135715,
-  "last_attempt_at": 1796684123.9428768,
+  "health_checked_at": 1796687065.825747,
+  "last_attempt_at": 1796685952.129965,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -190,6 +190,28 @@
       ],
       "disabled": false,
       "checked_at": 1796683439.2149506,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "茅台",
+      "urls": [
+        "https://mtzy5.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        16,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796687046.0763783,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1353,9 +1375,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 21,
-    "api_hints": 14,
-    "pending_brands": 636,
+    "brands": 22,
+    "api_hints": 15,
+    "pending_brands": 635,
     "health_tested": 658,
     "playable_samples": 1,
     "stable_sources": 0
