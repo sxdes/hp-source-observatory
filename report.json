@@ -2,12 +2,35 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796680465.149086,
-  "health_checked_at": 1796683448.382697,
-  "last_attempt_at": 1796682280.4260163,
+  "health_checked_at": 1796685253.7135715,
+  "last_attempt_at": 1796684123.9428768,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
+    {
+      "name": "天涯影视",
+      "urls": [
+        "https://tyyszy.com/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        28,
+        32,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796685233.822846,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
     {
       "name": "无尽",
       "urls": [
@@ -69,6 +92,31 @@
       }
     },
     {
+      "name": "极速",
+      "urls": [
+        "https://jszyapi.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        16,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796685236.1427684,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "牛牛",
       "urls": [
         "https://api.niuniuzy.me/api.php/provide/vod"
@@ -88,6 +136,32 @@
       "disabled": false,
       "checked_at": 1796683437.062308,
       "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "猫眼",
+      "urls": [
+        "https://api.maoyanapi.top/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        1,
+        4,
+        5,
+        8,
+        41,
+        10
+      ],
+      "disabled": false,
+      "checked_at": 1796685238.280162,
+      "status": "api_failed",
       "playback": {
         "stage": "not_tested",
         "checked_at": null
@@ -123,6 +197,27 @@
       }
     },
     {
+      "name": "虎牙",
+      "urls": [
+        "https://huyazy.net/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796685249.31065,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "豪华",
       "urls": [
         "https://haohuazy.com/api.php/provide/vod/"
@@ -141,6 +236,36 @@
       "playback": {
         "stage": "shared_sample",
         "checked_at": 1795174864.801205
+      }
+    },
+    {
+      "name": "金鹰",
+      "urls": [
+        "https://jyzyapi.com/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        9,
+        16,
+        18,
+        28,
+        30,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796685251.869133,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
       }
     },
     {
@@ -1228,9 +1353,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 16,
-    "api_hints": 9,
-    "pending_brands": 641,
+    "brands": 21,
+    "api_hints": 14,
+    "pending_brands": 636,
     "health_tested": 658,
     "playable_samples": 1,
     "stable_sources": 0
