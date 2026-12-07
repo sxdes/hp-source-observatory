@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "generated_at": 1795350920.7603812,
-  "detected_at": 1796658451.120304,
-  "health_checked_at": 1796679825.5904305,
-  "last_attempt_at": 1796678592.62208,
-  "last_attempt": "not_due",
+  "detected_at": 1796680465.149086,
+  "health_checked_at": 1796681662.0243037,
+  "last_attempt_at": 1796680432.9981434,
+  "last_attempt": "completed",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -34,8 +34,8 @@
       "checked_at": 1795434337.4961686,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1796658451.120304
+        "stage": "segments_fast",
+        "checked_at": 1796680465.149086
       }
     },
     {
@@ -64,8 +64,8 @@
       "checked_at": 1795156506.794159,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1796658451.120304
+        "stage": "decoded_sample",
+        "checked_at": 1796680432.9981434
       }
     },
     {
@@ -934,7 +934,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796658451.120304,
+      "checked_at": 1796680465.149086,
       "stable": false
     },
     {
@@ -948,7 +948,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796658451.120304,
+      "checked_at": 1796680465.149086,
       "stable": false
     },
     {
@@ -959,10 +959,10 @@
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
-      "segments_fast": false,
-      "decode": "not_tested",
+      "segments_fast": true,
+      "decode": "sample_passed",
       "same_media_as": null,
-      "checked_at": 1796658451.120304,
+      "checked_at": 1796680465.149086,
       "stable": false
     },
     {
@@ -973,10 +973,10 @@
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
-      "segments_fast": false,
+      "segments_fast": true,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796658451.120304,
+      "checked_at": 1796680465.149086,
       "stable": false
     },
     {
@@ -990,7 +990,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796658451.120304,
+      "checked_at": 1796680465.149086,
       "stable": false
     },
     {
@@ -1110,7 +1110,7 @@
     "api_hints": 5,
     "pending_brands": 646,
     "health_tested": 658,
-    "playable_samples": 0,
+    "playable_samples": 1,
     "stable_sources": 0
   },
   "policy": {
