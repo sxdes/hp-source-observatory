@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796658451.120304,
-  "health_checked_at": 1796667160.8059974,
-  "last_attempt_at": 1796667576.8220818,
+  "health_checked_at": 1796668968.8436246,
+  "last_attempt_at": 1796669389.6489887,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -66,6 +66,69 @@
       "playback": {
         "stage": "segments_slow",
         "checked_at": 1796658451.120304
+      }
+    },
+    {
+      "name": "🚀155",
+      "urls": [
+        "https://155api.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23,
+        32,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796668962.4124117,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🚀番外",
+      "urls": [
+        "http://fhapi9.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23
+      ],
+      "disabled": false,
+      "checked_at": 1796668955.603302,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🚀色猫",
+      "urls": [
+        "https://caiji.semaozy.net/inc/apijson_vod.php/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796668953.0782645,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
       }
     },
     {
@@ -1043,9 +1106,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 8,
-    "api_hints": 2,
-    "pending_brands": 649,
+    "brands": 11,
+    "api_hints": 5,
+    "pending_brands": 646,
     "health_tested": 658,
     "playable_samples": 0,
     "stable_sources": 0
