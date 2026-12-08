@@ -2,12 +2,67 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796680465.149086,
-  "health_checked_at": 1796697909.7973728,
-  "last_attempt_at": 1796696920.0441437,
+  "health_checked_at": 1796699742.4957232,
+  "last_attempt_at": 1796698779.66632,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
+    {
+      "name": "360",
+      "urls": [
+        "https://360zy.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        16,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796699733.9762383,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "光速",
+      "urls": [
+        "https://api.guangsuapi.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        9,
+        18,
+        20,
+        28,
+        30,
+        32,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796699740.055806,
+      "status": "api_readable",
+      "playback": {
+        "stage": "shared_sample",
+        "checked_at": 1795174864.801205
+      }
+    },
     {
       "name": "天涯影视",
       "urls": [
@@ -312,6 +367,31 @@
       "playback": {
         "stage": "not_tested",
         "checked_at": null
+      }
+    },
+    {
+      "name": "魔都",
+      "urls": [
+        "https://caiji.moduapi.cc/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796699736.7382178,
+      "status": "api_readable",
+      "playback": {
+        "stage": "segments_slow",
+        "checked_at": 1795172485.356886
       }
     },
     {
@@ -1399,9 +1479,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 23,
-    "api_hints": 16,
-    "pending_brands": 634,
+    "brands": 26,
+    "api_hints": 19,
+    "pending_brands": 631,
     "health_tested": 658,
     "playable_samples": 1,
     "stable_sources": 0
