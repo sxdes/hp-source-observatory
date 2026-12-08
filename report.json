@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796724542.263259,
-  "health_checked_at": 1796730527.6186476,
-  "last_attempt_at": 1796730073.4221277,
+  "health_checked_at": 1796732344.9177804,
+  "last_attempt_at": 1796731901.5715225,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -171,7 +171,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796683435.3362699,
+      "checked_at": 1796732329.928374,
       "status": "api_readable",
       "playback": {
         "stage": "decoded_sample",
@@ -204,6 +204,26 @@
       }
     },
     {
+      "name": "桃花资源",
+      "urls": [
+        "https://thzy1.me/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796732336.9415364,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "橘猫影视",
       "urls": [
         "http://www.zitv.cc/api.php/provide/vod/"
@@ -227,7 +247,7 @@
     {
       "name": "牛牛",
       "urls": [
-        "https://api.niuniuzy.me/api.php/provide/vod"
+        "https://api.niuniuzy.me/api.php/provide/vod/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -242,7 +262,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1796683437.062308,
+      "checked_at": 1796732331.9100473,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -453,7 +473,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796683432.3844702,
+      "checked_at": 1796732326.1282756,
       "status": "api_readable",
       "playback": {
         "stage": "shared_sample",
@@ -603,7 +623,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1796668962.4124117,
+      "checked_at": 1796732323.9359865,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1723,9 +1743,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 37,
-    "api_hints": 27,
-    "pending_brands": 623,
+    "brands": 38,
+    "api_hints": 28,
+    "pending_brands": 622,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
