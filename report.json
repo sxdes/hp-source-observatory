@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796702507.176749,
-  "health_checked_at": 1796712419.9375107,
-  "last_attempt_at": 1796711684.47674,
+  "health_checked_at": 1796714232.6868844,
+  "last_attempt_at": 1796713497.1532378,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -164,6 +164,27 @@
       }
     },
     {
+      "name": "橘猫影视",
+      "urls": [
+        "http://www.zitv.cc/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        20,
+        30
+      ],
+      "disabled": false,
+      "checked_at": 1796714223.706741,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "牛牛",
       "urls": [
         "https://api.niuniuzy.me/api.php/provide/vod"
@@ -215,6 +236,33 @@
       }
     },
     {
+      "name": "百度",
+      "urls": [
+        "https://api.apibdzy.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        20,
+        28,
+        30,
+        32,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796714212.5912304,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "红牛",
       "urls": [
         "http://hongniuzy2.com/api.php/provide/vod/"
@@ -237,6 +285,26 @@
       ],
       "disabled": false,
       "checked_at": 1796683439.2149506,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "艾旦影视",
+      "urls": [
+        "https://lovedan.net/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        20
+      ],
+      "disabled": false,
+      "checked_at": 1796714215.8019402,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -629,6 +697,27 @@
       ],
       "disabled": false,
       "checked_at": 1796688861.2064228,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "奈飞工厂",
+      "urls": [
+        "https://www.netflixgc.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796714229.4117107,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1594,9 +1683,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 31,
-    "api_hints": 22,
-    "pending_brands": 629,
+    "brands": 35,
+    "api_hints": 25,
+    "pending_brands": 625,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
