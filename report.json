@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "generated_at": 1796710647.2142804,
-  "detected_at": 1796702507.176749,
-  "health_checked_at": 1796723292.939676,
-  "last_attempt_at": 1796722699.3339775,
-  "last_attempt": "not_due",
+  "detected_at": 1796724542.263259,
+  "health_checked_at": 1796725092.090975,
+  "last_attempt_at": 1796724512.277329,
+  "last_attempt": "completed",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -28,6 +28,26 @@
       ],
       "disabled": false,
       "checked_at": 1796699733.9762383,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "AV-JKUN资源",
+      "urls": [
+        "https://jkunzyapi.com/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        32
+      ],
+      "disabled": false,
+      "checked_at": 1796725072.674498,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -104,8 +124,8 @@
       "checked_at": 1796685233.822846,
       "status": "api_readable",
       "playback": {
-        "stage": "not_tested",
-        "checked_at": null
+        "stage": "segments_slow",
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -160,7 +180,7 @@
       "status": "api_readable",
       "playback": {
         "stage": "segments_fast",
-        "checked_at": 1796702507.176749
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -330,7 +350,7 @@
       "status": "api_readable",
       "playback": {
         "stage": "sequence_gaps",
-        "checked_at": 1796702507.176749
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -371,8 +391,8 @@
       "checked_at": 1796685249.31065,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1796702507.176749
+        "stage": "segments_fast",
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -464,8 +484,8 @@
       "checked_at": 1796688879.8324401,
       "status": "api_readable",
       "playback": {
-        "stage": "sample_incomplete",
-        "checked_at": 1796702507.176749
+        "stage": "identity_unverified",
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -495,7 +515,7 @@
       "status": "api_readable",
       "playback": {
         "stage": "segments_fast",
-        "checked_at": 1796702507.176749
+        "checked_at": 1796724542.263259
       }
     },
     {
@@ -1487,6 +1507,20 @@
   ],
   "tests": [
     {
+      "name": "天涯影视",
+      "identity": true,
+      "coverage": "sampled",
+      "encryption": "none",
+      "complete_sequence": true,
+      "missing": [],
+      "segments": 2,
+      "segments_fast": false,
+      "decode": "not_tested",
+      "same_media_as": null,
+      "checked_at": 1796724542.263259,
+      "stable": false
+    },
+    {
       "name": "极速",
       "identity": true,
       "coverage": "sampled",
@@ -1497,7 +1531,7 @@
       "segments_fast": true,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796702507.176749,
+      "checked_at": 1796724542.263259,
       "stable": false
     },
     {
@@ -1508,10 +1542,10 @@
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
-      "segments_fast": false,
+      "segments_fast": true,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796702507.176749,
+      "checked_at": 1796724542.263259,
       "stable": false
     },
     {
@@ -1525,7 +1559,7 @@
       "segments_fast": true,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796702507.176749,
+      "checked_at": 1796724542.263259,
       "stable": false
     },
     {
@@ -1539,25 +1573,11 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796702507.176749,
+      "checked_at": 1796724542.263259,
       "stable": false
     },
     {
       "name": "量子",
-      "identity": true,
-      "coverage": "probe_failed",
-      "encryption": "none",
-      "complete_sequence": true,
-      "missing": [],
-      "segments": 1,
-      "segments_fast": true,
-      "decode": "not_tested",
-      "same_media_as": null,
-      "checked_at": 1796702507.176749,
-      "stable": false
-    },
-    {
-      "name": "ikun",
       "identity": false,
       "coverage": "not_tested",
       "encryption": "unknown",
@@ -1567,7 +1587,7 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796702507.176749,
+      "checked_at": 1796724542.263259,
       "stable": false
     },
     {
@@ -1683,9 +1703,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 35,
-    "api_hints": 25,
-    "pending_brands": 625,
+    "brands": 36,
+    "api_hints": 26,
+    "pending_brands": 624,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
