@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796746577.476344,
-  "health_checked_at": 1796734153.3089466,
-  "last_attempt_at": 1796748399.53229,
+  "health_checked_at": 1796750432.9423032,
+  "last_attempt_at": 1796750228.0682328,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -789,6 +789,26 @@
       ],
       "disabled": false,
       "checked_at": 1796701551.9415593,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "PPnix",
+      "urls": [
+        "https://www.ppnix.com/cn/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796750431.3955758,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1837,9 +1857,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 42,
+    "brands": 43,
     "api_hints": 31,
-    "pending_brands": 618,
+    "pending_brands": 617,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
