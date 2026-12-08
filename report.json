@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1795350920.7603812,
   "detected_at": 1796680465.149086,
-  "health_checked_at": 1796687065.825747,
-  "last_attempt_at": 1796685952.129965,
+  "health_checked_at": 1796688882.982292,
+  "last_attempt_at": 1796687780.138319,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -261,6 +261,30 @@
       }
     },
     {
+      "name": "量子",
+      "urls": [
+        "https://lzizy1.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        16,
+        18,
+        36,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796688879.8324401,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "金鹰",
       "urls": [
         "https://jyzyapi.com/provide/vod/"
@@ -401,7 +425,7 @@
         1
       ],
       "disabled": false,
-      "checked_at": 1796667139.5986128,
+      "checked_at": 1796688866.8200788,
       "status": "publication_verified",
       "playback": {
         "stage": "web_unadapted",
@@ -443,7 +467,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796650844.260969,
+      "checked_at": 1796688861.2064228,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -485,7 +509,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1796667153.6841028,
+      "checked_at": 1796688879.0585766,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -525,7 +549,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796649041.1290553,
+      "checked_at": 1796688858.4396522,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1375,9 +1399,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 22,
-    "api_hints": 15,
-    "pending_brands": 635,
+    "brands": 23,
+    "api_hints": 16,
+    "pending_brands": 634,
     "health_tested": 658,
     "playable_samples": 1,
     "stable_sources": 0
