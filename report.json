@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796724542.263259,
-  "health_checked_at": 1796732344.9177804,
-  "last_attempt_at": 1796731901.5715225,
+  "health_checked_at": 1796734153.3089466,
+  "last_attempt_at": 1796733745.0837696,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -631,6 +631,50 @@
       }
     },
     {
+      "name": "🚀深林",
+      "urls": [
+        "https://slapibf.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23,
+        32,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796734146.577484,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🚀玉兔",
+      "urls": [
+        "https://apiyutu.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23,
+        32,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796734142.3967354,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "🚀番外",
       "urls": [
         "http://fhapi9.com/api.php/provide/vod/"
@@ -757,6 +801,26 @@
       ],
       "disabled": false,
       "checked_at": 1796688861.2064228,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "奈菲影视",
+      "urls": [
+        "https://www.nfyingshi.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796734149.5858235,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1743,9 +1807,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 38,
-    "api_hints": 28,
-    "pending_brands": 622,
+    "brands": 41,
+    "api_hints": 30,
+    "pending_brands": 619,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
