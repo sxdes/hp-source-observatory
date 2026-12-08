@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796768686.650843,
-  "health_checked_at": 1796768527.7433112,
-  "last_attempt_at": 1796768665.126094,
-  "last_attempt": "completed",
+  "health_checked_at": 1796770342.5207648,
+  "last_attempt_at": 1796770524.3493192,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -505,6 +505,26 @@
       }
     },
     {
+      "name": "采集影视",
+      "urls": [
+        "https://dy.7772888.xyz/api.php/tvbox"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        28
+      ],
+      "disabled": false,
+      "checked_at": 1796770337.3586476,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
       "name": "量子",
       "urls": [
         "https://lzizy1.com/api.php/provide/vod/"
@@ -889,6 +909,27 @@
       }
     },
     {
+      "name": "影猫仓库",
+      "urls": [
+        "https://www.ymck.pro/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        26
+      ],
+      "disabled": false,
+      "checked_at": 1796770341.5346806,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "歪比巴卜",
       "urls": [
         "https://wbbb1.com/"
@@ -944,6 +985,26 @@
       ],
       "disabled": false,
       "checked_at": 1796710623.8335788,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "独播库",
+      "urls": [
+        "https://www.dbku.tv/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796770340.351805,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1799,9 +1860,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 42,
-    "api_hints": 30,
-    "pending_brands": 618,
+    "brands": 45,
+    "api_hints": 31,
+    "pending_brands": 615,
     "health_tested": 661,
     "playable_samples": 2,
     "stable_sources": 0
