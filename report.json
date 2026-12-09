@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796768686.650843,
-  "health_checked_at": 1796772192.348246,
-  "last_attempt_at": 1796772368.7673206,
+  "health_checked_at": 1796773988.7842982,
+  "last_attempt_at": 1796774211.9668133,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -174,8 +174,8 @@
       "checked_at": 1796732329.928374,
       "status": "api_readable",
       "playback": {
-        "stage": "decoded_sample",
-        "checked_at": 1796680432.9981434
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1796658405.2678685
       }
     },
     {
@@ -1864,7 +1864,7 @@
     "api_hints": 31,
     "pending_brands": 615,
     "health_tested": 661,
-    "playable_samples": 2,
+    "playable_samples": 1,
     "stable_sources": 0
   },
   "policy": {
