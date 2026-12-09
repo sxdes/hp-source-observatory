@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796790753.033576,
-  "health_checked_at": 1796804764.2472916,
-  "last_attempt_at": 1796803538.636237,
+  "health_checked_at": 1796806563.4019606,
+  "last_attempt_at": 1796805397.6218326,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -799,6 +799,27 @@
       ],
       "disabled": false,
       "checked_at": 1796750431.3955758,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "SA影视",
+      "urls": [
+        "https://safilm69.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        37,
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796806557.8953433,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2129,9 +2150,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 57,
+    "brands": 58,
     "api_hints": 31,
-    "pending_brands": 603,
+    "pending_brands": 602,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
