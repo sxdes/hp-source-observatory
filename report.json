@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796856978.437114,
-  "health_checked_at": 1796855480.0472076,
-  "last_attempt_at": 1796856957.717544,
-  "last_attempt": "completed",
+  "health_checked_at": 1796859078.598443,
+  "last_attempt_at": 1796858785.9178784,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -68,6 +68,26 @@
       ],
       "disabled": false,
       "checked_at": 1796819225.2795236,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "AV-老色逼资源",
+      "urls": [
+        "https://apilsbzy1.com/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        32
+      ],
+      "disabled": false,
+      "checked_at": 1796859073.9335265,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -238,6 +258,27 @@
       ],
       "disabled": false,
       "checked_at": 1796714223.706741,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "爱奇艺资源站",
+      "urls": [
+        "https://iqiyizyapi.com/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796859070.7150166,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1273,6 +1314,27 @@
       }
     },
     {
+      "name": "开心影院",
+      "urls": [
+        "https://www.kxyy1.cc/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796859076.5998044,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "影猫仓库",
       "urls": [
         "https://www.ymck.pro/"
@@ -2285,9 +2347,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 65,
-    "api_hints": 33,
-    "pending_brands": 595,
+    "brands": 68,
+    "api_hints": 35,
+    "pending_brands": 592,
     "health_tested": 661,
     "playable_samples": 2,
     "stable_sources": 0
