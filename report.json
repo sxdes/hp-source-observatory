@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796790753.033576,
-  "health_checked_at": 1796792082.366006,
-  "last_attempt_at": 1796792524.0252342,
+  "health_checked_at": 1796793892.1056933,
+  "last_attempt_at": 1796794367.7464967,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -799,6 +799,26 @@
       ],
       "disabled": false,
       "checked_at": 1796750431.3955758,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "edelholz.cn",
+      "urls": [
+        "https://www.edelholz.cn/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        23
+      ],
+      "disabled": false,
+      "checked_at": 1796793884.2957962,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1968,9 +1988,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 49,
+    "brands": 50,
     "api_hints": 31,
-    "pending_brands": 611,
+    "pending_brands": 610,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
