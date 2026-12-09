@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1796710647.2142804,
+  "generated_at": 1796797577.9499118,
   "detected_at": 1796790753.033576,
-  "health_checked_at": 1796795703.7194757,
-  "last_attempt_at": 1796796226.75057,
+  "health_checked_at": 1796797514.1116211,
+  "last_attempt_at": 1796798039.1496158,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -386,7 +386,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796687046.0763783,
+      "checked_at": 1796797502.9521284,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -407,8 +407,8 @@
         32
       ],
       "disabled": false,
-      "checked_at": 1796706978.4357753,
-      "status": "api_readable",
+      "checked_at": 1796797492.5534024,
+      "status": "api_failed",
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1796768665.126094
@@ -452,7 +452,7 @@
         36
       ],
       "disabled": false,
-      "checked_at": 1796708779.1619027,
+      "checked_at": 1796797499.104353,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -1124,7 +1124,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796688858.4396522,
+      "checked_at": 1796797508.109026,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1544,14 +1544,14 @@
       "title": "CCSH/IPTV",
       "note": "直播、EPG、台标采集项目；频道归一和黑白名单思路可参考，上游测速不代表HP。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1795156031.622942,
+        "status": "data_read",
+        "checked_at": 1796797514.1151133,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1795156031.622942
+      "status": "readable",
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 26,
@@ -1561,13 +1561,13 @@
       "note": "发布主站ymck.pro和备用ymck.me、ymck.xyz，保留发布页并关联实际站点。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156042.6105177,
+        "checked_at": 1796797514.1151133,
         "documents": 1,
         "sites": 3,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156042.6105177
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 27,
@@ -1577,13 +1577,13 @@
       "note": "综合导航，原影视锚点保留，只采影视范围；不能把AI、生活工具或推广链接当片源。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1795156043.3281796,
+        "checked_at": 1796797514.1151133,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1795156043.3281796
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 28,
@@ -1593,13 +1593,13 @@
       "note": "多仓/单仓TVBox与影视仓配置；只解析公开配置数据，不加载JAR、Python或JS爬虫。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156043.361576,
+        "checked_at": 1796797514.1151133,
         "documents": 2,
-        "sites": 47,
-        "reference_links": 0
+        "sites": 9,
+        "reference_links": 7
       },
       "status": "readable",
-      "checked_at": 1795156043.361576
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 29,
@@ -1608,14 +1608,14 @@
       "title": "djteang/OrangeTV",
       "note": "可自建Next.js聚合播放器，空壳无内置源；不能直接放GitHub Pages替代HP检测。去广告仅删不连续标签；LICENSE为CC BY-NC-SA 4.0，与README的MIT徽章不一致。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1795156068.1148064,
+        "status": "data_read",
+        "checked_at": 1796797514.1151133,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1795156068.1148064
+      "status": "readable",
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 30,
@@ -1625,13 +1625,13 @@
       "note": "TOMATOX和ZY Player资源API清单，含XML格式；接口通过不等于当前JSON插件直接兼容。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156078.5126886,
+        "checked_at": 1796797514.1151133,
         "documents": 2,
-        "sites": 155,
-        "reference_links": 2
+        "sites": 50,
+        "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156078.5126886
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 31,
@@ -1641,13 +1641,13 @@
       "note": "README中的单仓/多仓入口索引，不是检测程序；只登记配置地址。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156120.5220435,
+        "checked_at": 1796797514.1151133,
         "documents": 1,
         "sites": 0,
         "reference_links": 18
       },
       "status": "readable",
-      "checked_at": 1795156120.5220435
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 32,
@@ -1657,13 +1657,13 @@
       "note": "大型历史配置混合仓；适合提取采集API，跳过成人配置、令牌文件、脚本和二进制。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156141.2214618,
+        "checked_at": 1796797514.1151133,
         "documents": 2,
-        "sites": 69,
+        "sites": 17,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156141.2214618
+      "checked_at": 1796797514.1151133
     },
     {
       "id": 33,
@@ -1999,15 +1999,15 @@
     "new_approvals": 0
   },
   "discovery": {
-    "cached_site_URLs": 592,
-    "cached_reference_links": 160,
+    "cached_site_URLs": 668,
+    "cached_reference_links": 164,
     "origins_checked": 21,
-    "updated_at": 1796710642.1603475,
+    "updated_at": 1796797576.3883765,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 30,
+    "readable_inputs": 32,
     "brands": 51,
     "api_hints": 31,
     "pending_brands": 609,
