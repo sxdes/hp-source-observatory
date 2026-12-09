@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796790753.033576,
-  "health_checked_at": 1796802952.2158794,
+  "health_checked_at": 1796804764.2472916,
   "last_attempt_at": 1796803538.636237,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -806,6 +806,26 @@
       }
     },
     {
+      "name": "SA视频",
+      "urls": [
+        "https://www.lsjys11.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796804741.9512231,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "edelholz.cn",
       "urls": [
         "https://www.edelholz.cn/"
@@ -968,6 +988,27 @@
       }
     },
     {
+      "name": "剧踪影院",
+      "urls": [
+        "https://www.juzong01.me/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796804748.0316727,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "千千影视",
       "urls": [
         "https://www.qqys01.com/"
@@ -981,6 +1022,26 @@
       ],
       "disabled": false,
       "checked_at": 1796802944.7721667,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "太乙电影",
+      "urls": [
+        "https://ww96.taiee.xyz/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796804761.3513207,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2068,9 +2129,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 54,
+    "brands": 57,
     "api_hints": 31,
-    "pending_brands": 606,
+    "pending_brands": 603,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
