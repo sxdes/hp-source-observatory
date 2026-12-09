@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796812847.119648,
-  "health_checked_at": 1796821062.6113646,
-  "last_attempt_at": 1796820146.9253829,
+  "health_checked_at": 1796822862.2016509,
+  "last_attempt_at": 1796821959.1758907,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -766,6 +766,26 @@
       }
     },
     {
+      "name": "66 大片网",
+      "urls": [
+        "https://www.77dpw.vip/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796822856.901094,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "7itv.com",
       "urls": [
         "https://www.7itv.com/"
@@ -1207,6 +1227,27 @@
       ],
       "disabled": false,
       "checked_at": 1796710623.8335788,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "片库",
+      "urls": [
+        "https://4k01.pianku.online/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796822855.5327785,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2150,9 +2191,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 58,
+    "brands": 60,
     "api_hints": 31,
-    "pending_brands": 602,
+    "pending_brands": 600,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
