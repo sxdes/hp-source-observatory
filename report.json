@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796710647.2142804,
   "detected_at": 1796768686.650843,
-  "health_checked_at": 1796786657.4923294,
-  "last_attempt_at": 1796787086.526068,
+  "health_checked_at": 1796788474.2592392,
+  "last_attempt_at": 1796788898.9731493,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -799,6 +799,26 @@
       ],
       "disabled": false,
       "checked_at": 1796750431.3955758,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "freeys.cc",
+      "urls": [
+        "https://www.freeys.cc/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        23
+      ],
+      "disabled": false,
+      "checked_at": 1796788467.1969638,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1920,9 +1940,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 30,
-    "brands": 48,
+    "brands": 49,
     "api_hints": 31,
-    "pending_brands": 612,
+    "pending_brands": 611,
     "health_tested": 661,
     "playable_samples": 1,
     "stable_sources": 0
