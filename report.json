@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796856978.437114,
-  "health_checked_at": 1796860904.2495434,
-  "last_attempt_at": 1796860598.5409503,
+  "health_checked_at": 1796862707.0754492,
+  "last_attempt_at": 1796862457.539394,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -27,7 +27,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796699733.9762383,
+      "checked_at": 1796862699.0879872,
       "status": "api_readable",
       "playback": {
         "stage": "decoded_sample",
@@ -216,7 +216,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796775772.3959043,
+      "checked_at": 1796862695.951523,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -258,6 +258,26 @@
       ],
       "disabled": false,
       "checked_at": 1796714223.706741,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "滴滴资源",
+      "urls": [
+        "https://api.ddapi.cc/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1796862705.26996,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -588,7 +608,7 @@
         28
       ],
       "disabled": false,
-      "checked_at": 1796770337.3586476,
+      "checked_at": 1796862692.1144168,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -696,7 +716,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796699736.7382178,
+      "checked_at": 1796862701.6429372,
       "status": "api_readable",
       "playback": {
         "stage": "sample_incomplete",
@@ -2347,9 +2367,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 68,
-    "api_hints": 35,
-    "pending_brands": 592,
+    "brands": 69,
+    "api_hints": 36,
+    "pending_brands": 591,
     "health_tested": 661,
     "playable_samples": 2,
     "stable_sources": 0
