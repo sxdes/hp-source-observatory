@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796797577.9499118,
   "detected_at": 1796856978.437114,
-  "health_checked_at": 1796862707.0754492,
-  "last_attempt_at": 1796862457.539394,
+  "health_checked_at": 1796864513.9831324,
+  "last_attempt_at": 1796864285.1610346,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -166,6 +166,36 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1796812787.7217376
+      }
+    },
+    {
+      "name": "无尽",
+      "urls": [
+        "https://api.wujinapi.me/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        5,
+        9,
+        14,
+        16,
+        20,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1796864504.4655278,
+      "status": "api_readable",
+      "playback": {
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1796834895.426297
       }
     },
     {
@@ -1355,6 +1385,26 @@
       }
     },
     {
+      "name": "影夕视频",
+      "urls": [
+        "https://yingxivod.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1796864508.7654228,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "影猫仓库",
       "urls": [
         "https://www.ymck.pro/"
@@ -1512,6 +1562,27 @@
       ],
       "disabled": false,
       "checked_at": 1796797508.109026,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "豆花电影网",
+      "urls": [
+        "https://dhvideo.cc/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1796864507.399401,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2367,9 +2438,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 69,
-    "api_hints": 36,
-    "pending_brands": 591,
+    "brands": 72,
+    "api_hints": 37,
+    "pending_brands": 588,
     "health_tested": 661,
     "playable_samples": 2,
     "stable_sources": 0
