@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": 1796797577.9499118,
+  "generated_at": 1796884481.9380906,
   "detected_at": 1796878980.640382,
-  "health_checked_at": 1796882604.0697799,
+  "health_checked_at": 1796884439.0973077,
   "last_attempt_at": 1796882596.0317535,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -138,7 +138,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796699740.055806,
+      "checked_at": 1796884421.556973,
       "status": "api_readable",
       "playback": {
         "stage": "shared_sample",
@@ -477,7 +477,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796797502.9521284,
+      "checked_at": 1796884416.0112333,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -543,7 +543,7 @@
         36
       ],
       "disabled": false,
-      "checked_at": 1796797499.104353,
+      "checked_at": 1796884409.107245,
       "status": "api_readable",
       "playback": {
         "stage": "segments_fast",
@@ -969,7 +969,7 @@
         23
       ],
       "disabled": false,
-      "checked_at": 1796701551.9415593,
+      "checked_at": 1796884425.8288634,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2131,13 +2131,13 @@
       "note": "VOD API与XPTV执行型扩展混合；仅提取HTTP采集API，不运行扩展。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156183.1230943,
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 35,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156183.1230943
+      "checked_at": 1796884439.100755
     },
     {
       "id": 34,
@@ -2147,13 +2147,13 @@
       "note": "TVBox单仓/多仓及直播混合配置，适合配置索引和公开API线索，不能整包接入。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156184.0063097,
+        "checked_at": 1796884439.100755,
         "documents": 2,
-        "sites": 84,
-        "reference_links": 25
+        "sites": 101,
+        "reference_links": 58
       },
       "status": "readable",
-      "checked_at": 1795156184.0063097
+      "checked_at": 1796884439.100755
     },
     {
       "id": 35,
@@ -2162,14 +2162,14 @@
       "title": "best-fan/iptv-sources",
       "note": "8份直播列表加README，当前树未提供采集验证脚本；适合直播参考，重复链接已合并。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1795156223.5012493,
+        "status": "data_read",
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1795156223.5012493
+      "status": "readable",
+      "checked_at": 1796884439.100755
     },
     {
       "id": 36,
@@ -2178,14 +2178,14 @@
       "title": "liu673cn/box",
       "note": "历史Box配置与多仓清单；只取公开数据，README的DNS修改建议不作为操作指令。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1795156368.467296,
+        "status": "fetch_failed",
+        "checked_at": 1796884439.100755,
         "documents": 2,
-        "sites": 28,
-        "reference_links": 31
+        "sites": 0,
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1795156368.467296
+      "status": "fetch_failed",
+      "checked_at": 1796884439.100755
     },
     {
       "id": 37,
@@ -2194,14 +2194,14 @@
       "title": "XXS · 影视导航大全",
       "note": "影视网站入口导航，跳转页只解出公开目标地址，拒绝邀请码、解析器和下载广告。 Chrome按网站分组读取127条，缓存69个在线网站地址及57个其他参考；这不是HP可达证明。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1795156401.00645,
+        "status": "data_read",
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1795156401.00645
+      "status": "readable",
+      "checked_at": 1796884439.100755
     },
     {
       "id": 38,
@@ -2210,14 +2210,14 @@
       "title": "suxuang/myIPTV",
       "note": "手工维护的IPv4/IPv6直播列表；运营商和地区会影响可用性，保留为直播参考。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1795156401.067177,
+        "status": "fetch_failed",
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1795156401.067177
+      "status": "fetch_failed",
+      "checked_at": 1796884439.100755
     },
     {
       "id": 39,
@@ -2226,14 +2226,14 @@
       "title": "jhihhe/MovieHub",
       "note": "Electron电影收藏/磁力抓取和TMDB元数据；可借鉴解析、离线缓存、去重。现有窗口关闭sandbox/webSecurity，不直接部署为HP守护；未读.env。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1795156404.2280083,
+        "status": "fetch_failed",
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1795156404.2280083
+      "status": "fetch_failed",
+      "checked_at": 1796884439.100755
     },
     {
       "id": 40,
@@ -2243,13 +2243,13 @@
       "note": "用户提供的导航入口，保留以便失效时重抓；分类内容由实际页面核实，不以URL数字推断。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156793.3658953,
+        "checked_at": 1796884439.100755,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156793.3658953
+      "checked_at": 1796884439.100755
     },
     {
       "id": 41,
@@ -2457,15 +2457,15 @@
     "new_approvals": 0
   },
   "discovery": {
-    "cached_site_URLs": 668,
-    "cached_reference_links": 164,
+    "cached_site_URLs": 685,
+    "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1796797576.3883765,
+    "updated_at": 1796884478.7490728,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 32,
+    "readable_inputs": 31,
     "brands": 72,
     "api_hints": 37,
     "pending_brands": 588,
