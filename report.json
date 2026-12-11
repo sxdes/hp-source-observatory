@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796884481.9380906,
   "detected_at": 1796944989.995436,
-  "health_checked_at": 1796947787.5140324,
-  "last_attempt_at": 1796946827.7531114,
+  "health_checked_at": 1796949616.297048,
+  "last_attempt_at": 1796948655.854436,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -87,7 +87,7 @@
         32
       ],
       "disabled": false,
-      "checked_at": 1796859073.9335265,
+      "checked_at": 1796949610.6966043,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -317,7 +317,7 @@
     {
       "name": "爱奇艺资源站",
       "urls": [
-        "https://iqiyizyapi.com/api.php/provide/vod"
+        "https://iqiyizyapi.com/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -328,8 +328,8 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796859070.7150166,
-      "status": "api_readable",
+      "checked_at": 1796949592.4037507,
+      "status": "api_failed",
       "playback": {
         "stage": "not_tested",
         "checked_at": null
@@ -1439,7 +1439,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1796710617.7173972,
+      "checked_at": 1796949612.6586893,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1480,7 +1480,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796710623.8335788,
+      "checked_at": 1796949613.79695,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
