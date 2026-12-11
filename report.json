@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "generated_at": 1796884481.9380906,
-  "detected_at": 1796944989.995436,
+  "detected_at": 1796967084.194945,
   "health_checked_at": 1796955038.6134615,
-  "last_attempt_at": 1796965169.8223326,
-  "last_attempt": "not_due",
+  "last_attempt_at": 1796966998.6255248,
+  "last_attempt": "completed",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -141,8 +141,8 @@
       "checked_at": 1796884421.556973,
       "status": "api_readable",
       "playback": {
-        "stage": "shared_sample",
-        "checked_at": 1795174864.801205
+        "stage": "segments_slow",
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -331,8 +331,8 @@
       "checked_at": 1796949592.4037507,
       "status": "api_failed",
       "playback": {
-        "stage": "not_tested",
-        "checked_at": null
+        "stage": "identity_unverified",
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -501,8 +501,8 @@
       "checked_at": 1796797492.5534024,
       "status": "api_failed",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1796878940.529653
+        "stage": "identity_unverified",
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -546,8 +546,8 @@
       "checked_at": 1796884409.107245,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1796768665.126094
+        "stage": "shared_sample",
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -567,8 +567,8 @@
       "checked_at": 1796732326.1282756,
       "status": "api_readable",
       "playback": {
-        "stage": "sample_incomplete",
-        "checked_at": 1796944989.995436
+        "stage": "shared_sample",
+        "checked_at": 1795174864.801205
       }
     },
     {
@@ -591,8 +591,8 @@
       "checked_at": 1796906159.5168812,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1796768665.126094
+        "stage": "sample_incomplete",
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -724,8 +724,8 @@
       "checked_at": 1796851832.6209857,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_fast",
-        "checked_at": 1796944989.995436
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1796834895.426297
       }
     },
     {
@@ -750,7 +750,7 @@
       "status": "api_readable",
       "playback": {
         "stage": "segments_slow",
-        "checked_at": 1795172485.356886
+        "checked_at": 1796967084.194945
       }
     },
     {
@@ -2270,21 +2270,35 @@
   ],
   "tests": [
     {
-      "name": "闪电",
+      "name": "魔都",
       "identity": true,
       "coverage": "sampled",
       "encryption": "none",
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
-      "segments_fast": true,
+      "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796944989.995436,
+      "checked_at": 1796967084.194945,
       "stable": false
     },
     {
-      "name": "ikun",
+      "name": "光速",
+      "identity": true,
+      "coverage": "sampled",
+      "encryption": "AES-128",
+      "complete_sequence": true,
+      "missing": [],
+      "segments": 2,
+      "segments_fast": false,
+      "decode": "not_tested",
+      "same_media_as": null,
+      "checked_at": 1796967084.194945,
+      "stable": false
+    },
+    {
+      "name": "爱奇艺资源站",
       "identity": false,
       "coverage": "not_tested",
       "encryption": "unknown",
@@ -2294,11 +2308,11 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796944989.995436,
+      "checked_at": 1796967084.194945,
       "stable": false
     },
     {
-      "name": "索尼",
+      "name": "茅台资源",
       "identity": false,
       "coverage": "not_tested",
       "encryption": "unknown",
@@ -2308,39 +2322,25 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796944989.995436,
+      "checked_at": 1796967084.194945,
       "stable": false
     },
     {
-      "name": "360",
+      "name": "虎牙资源",
       "identity": true,
       "coverage": "sampled",
       "encryption": "AES-128",
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
-      "segments_fast": true,
+      "segments_fast": false,
       "decode": "not_tested",
-      "same_media_as": null,
-      "checked_at": 1796944989.995436,
+      "same_media_as": "光速",
+      "checked_at": 1796967084.194945,
       "stable": false
     },
     {
-      "name": "红牛",
-      "identity": true,
-      "coverage": "sampled",
-      "encryption": "AES-128",
-      "complete_sequence": true,
-      "missing": [],
-      "segments": 2,
-      "segments_fast": true,
-      "decode": "sample_passed",
-      "same_media_as": null,
-      "checked_at": 1796944989.995436,
-      "stable": false
-    },
-    {
-      "name": "豪华",
+      "name": "豪华资源",
       "identity": true,
       "coverage": "probe_failed",
       "encryption": "unknown",
@@ -2350,11 +2350,11 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1796944989.995436,
+      "checked_at": 1796967084.194945,
       "stable": false
     },
     {
-      "name": "光速",
+      "name": "豪华",
       "identity": true,
       "coverage": "sampled",
       "encryption": "AES-128",
