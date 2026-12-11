@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1796884481.9380906,
+  "generated_at": 1796971371.1624897,
   "detected_at": 1796967084.194945,
-  "health_checked_at": 1796969515.2811165,
-  "last_attempt_at": 1796968826.62926,
+  "health_checked_at": 1796971348.5140395,
+  "last_attempt_at": 1796970654.0576208,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -406,7 +406,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796714212.5912304,
+      "checked_at": 1796971344.4818594,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -477,7 +477,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796884416.0112333,
+      "checked_at": 1796971330.193228,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -543,7 +543,7 @@
         36
       ],
       "disabled": false,
-      "checked_at": 1796884409.107245,
+      "checked_at": 1796971326.5739307,
       "status": "api_readable",
       "playback": {
         "stage": "shared_sample",
@@ -1356,7 +1356,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796712404.530619,
+      "checked_at": 1796971341.6673234,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1625,7 +1625,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 2,
@@ -1641,7 +1641,7 @@
         "reference_links": 0
       },
       "status": "connector_seed_cached",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 3,
@@ -1657,7 +1657,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 4,
@@ -1672,8 +1672,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1795264023.2447116
+      "status": "fetch_failed",
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 5,
@@ -1689,7 +1689,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 6,
@@ -1705,7 +1705,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 7,
@@ -1721,7 +1721,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1796971348.5174644
     },
     {
       "id": 8,
@@ -2259,13 +2259,13 @@
       "note": "实际页面已核实为资源采集分类；只从正文提取普通资源站，保留来源与详情地址，不采页脚推广。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1795156793.972259,
+        "checked_at": 1796971348.5174644,
         "documents": 1,
         "sites": 42,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795156793.972259
+      "checked_at": 1796971348.5174644
     }
   ],
   "tests": [
@@ -2446,12 +2446,12 @@
     "cached_site_URLs": 685,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1796884478.7490728,
+    "updated_at": 1796971349.648674,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 31,
+    "readable_inputs": 30,
     "brands": 72,
     "api_hints": 37,
     "pending_brands": 588,
