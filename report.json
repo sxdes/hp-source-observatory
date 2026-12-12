@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1796971371.1624897,
   "detected_at": 1797033185.22037,
-  "health_checked_at": 1797034689.9168432,
-  "last_attempt_at": 1797034989.3720927,
+  "health_checked_at": 1797036510.6042995,
+  "last_attempt_at": 1797036817.3484647,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -87,7 +87,7 @@
         32
       ],
       "disabled": false,
-      "checked_at": 1796949610.6966043,
+      "checked_at": 1797036489.5685847,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -221,7 +221,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796732329.928374,
+      "checked_at": 1797036498.8278384,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -543,7 +543,7 @@
         36
       ],
       "disabled": false,
-      "checked_at": 1796971326.5739307,
+      "checked_at": 1797036492.4738667,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -564,7 +564,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796732326.1282756,
+      "checked_at": 1797036495.3355935,
       "status": "api_readable",
       "playback": {
         "stage": "shared_sample",
