@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": 1796971371.1624897,
+  "generated_at": 1797058252.609623,
   "detected_at": 1797055255.142723,
-  "health_checked_at": 1797056413.3963265,
+  "health_checked_at": 1797058236.0731893,
   "last_attempt_at": 1797057065.6180353,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -266,7 +266,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1796732336.9415364,
+      "checked_at": 1797058220.9639926,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -338,7 +338,7 @@
     {
       "name": "牛牛",
       "urls": [
-        "https://api.niuniuzy.me/api.php/provide/vod/"
+        "https://api.niuniuzy.me/api.php/provide/vod"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -353,7 +353,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1796732331.9100473,
+      "checked_at": 1797058218.8377247,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -406,7 +406,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796971344.4818594,
+      "checked_at": 1797058212.0376503,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -477,7 +477,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796971330.193228,
+      "checked_at": 1797058206.4861686,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -1737,7 +1737,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795264023.2447116
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 9,
@@ -1753,7 +1753,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 10,
@@ -1769,7 +1769,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 11,
@@ -1785,7 +1785,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 12,
@@ -1801,7 +1801,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 13,
@@ -1817,7 +1817,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 14,
@@ -1832,8 +1832,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1795350882.9180322
+      "status": "fetch_failed",
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 15,
@@ -1849,7 +1849,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797058236.0766828
     },
     {
       "id": 16,
@@ -2437,7 +2437,7 @@
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 30,
+    "readable_inputs": 29,
     "brands": 72,
     "api_hints": 37,
     "pending_brands": 588,
