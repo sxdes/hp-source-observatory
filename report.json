@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": 1797058252.609623,
+  "generated_at": 1797145161.7414846,
   "detected_at": 1797143572.36046,
-  "health_checked_at": 1797143304.407432,
-  "last_attempt_at": 1797143526.5240915,
-  "last_attempt": "completed",
+  "health_checked_at": 1797145121.8805418,
+  "last_attempt_at": 1797145354.4250827,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -406,7 +406,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797058212.0376503,
+      "checked_at": 1797145114.9290233,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -477,7 +477,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797058206.4861686,
+      "checked_at": 1797145104.9353685,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -495,7 +495,8 @@
       "verification": "api",
       "origin_ids": [
         28,
-        32
+        32,
+        13
       ],
       "disabled": false,
       "checked_at": 1796797492.5534024,
@@ -1418,7 +1419,7 @@
         26
       ],
       "disabled": false,
-      "checked_at": 1796770341.5346806,
+      "checked_at": 1797145120.1487844,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1521,7 +1522,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796770340.351805,
+      "checked_at": 1797145117.9463744,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1865,7 +1866,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1795350882.9180322
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 17,
@@ -1881,7 +1882,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 18,
@@ -1897,7 +1898,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 19,
@@ -1913,7 +1914,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 20,
@@ -1923,13 +1924,13 @@
       "note": "两配置只作数据提取，167条已完成HP检查。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796710629.042555,
+        "checked_at": 1797145121.8839898,
         "documents": 1,
         "sites": 167,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 21,
@@ -1939,13 +1940,13 @@
       "note": "CC BY 4.0精选参考，128条中只提取普通影视公开网站；HP独立验证，不采信无广告宣传。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796710629.042555,
+        "checked_at": 1797145121.8839898,
         "documents": 1,
-        "sites": 49,
+        "sites": 51,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 22,
@@ -1961,7 +1962,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797123392.9674563
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 23,
@@ -1971,13 +1972,13 @@
       "note": "历史TVBox配置参考，98个小JSON/JSONC已数据提取，不加载执行型规则。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1796710629.042555,
+        "checked_at": 1797145121.8839898,
         "documents": 2,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796710629.042555
+      "checked_at": 1797145121.8839898
     },
     {
       "id": 24,
@@ -2443,10 +2444,10 @@
     "new_approvals": 0
   },
   "discovery": {
-    "cached_site_URLs": 685,
+    "cached_site_URLs": 687,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1796971349.648674,
+    "updated_at": 1797145157.1764295,
     "media_fetched": false
   },
   "counts": {
@@ -2454,7 +2455,7 @@
     "readable_inputs": 29,
     "brands": 72,
     "api_hints": 37,
-    "pending_brands": 588,
+    "pending_brands": 590,
     "health_tested": 661,
     "playable_samples": 3,
     "stable_sources": 0
