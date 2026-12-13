@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797145161.7414846,
   "detected_at": 1797143572.36046,
-  "health_checked_at": 1797154175.1858165,
-  "last_attempt_at": 1797154603.029317,
+  "health_checked_at": 1797155979.3581107,
+  "last_attempt_at": 1797156446.6922224,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -48,6 +48,27 @@
       ],
       "disabled": false,
       "checked_at": 1797014779.029304,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "AV-souav资源",
+      "urls": [
+        "https://api.souavzy.vip/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        32,
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1797155974.5074644,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -2453,9 +2474,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 72,
-    "api_hints": 37,
-    "pending_brands": 590,
+    "brands": 73,
+    "api_hints": 38,
+    "pending_brands": 589,
     "health_tested": 663,
     "playable_samples": 3,
     "stable_sources": 0
