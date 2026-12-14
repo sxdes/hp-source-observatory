@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797232164.5979362,
   "detected_at": 1797276021.228262,
-  "health_checked_at": 1797288166.1963153,
-  "last_attempt_at": 1797288803.1653092,
+  "health_checked_at": 1797289982.7139833,
+  "last_attempt_at": 1797290631.0214427,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -379,32 +379,6 @@
       "playback": {
         "stage": "decoded_sample",
         "checked_at": 1797209737.0674956
-      }
-    },
-    {
-      "name": "猫眼",
-      "urls": [
-        "https://api.maoyanapi.top/api.php/provide/vod"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        1,
-        4,
-        5,
-        8,
-        41,
-        10
-      ],
-      "disabled": false,
-      "checked_at": 1797166834.6477377,
-      "status": "api_failed",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
       }
     },
     {
@@ -2488,9 +2462,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 25,
-    "brands": 73,
-    "api_hints": 38,
-    "pending_brands": 589,
+    "brands": 72,
+    "api_hints": 37,
+    "pending_brands": 590,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
