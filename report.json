@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated_at": 1797145161.7414846,
-  "detected_at": 1797209777.083696,
-  "health_checked_at": 1797230227.0943482,
-  "last_attempt_at": 1797230032.2210531,
-  "last_attempt": "not_due",
+  "generated_at": 1797232164.5979362,
+  "detected_at": 1797231980.436313,
+  "health_checked_at": 1797232036.5658486,
+  "last_attempt_at": 1797231891.3743992,
+  "last_attempt": "completed",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -185,8 +185,8 @@
       "checked_at": 1797123395.3026874,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1797209777.083696
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1797209737.0674956
       }
     },
     {
@@ -245,8 +245,8 @@
       "checked_at": 1797036498.8278384,
       "status": "api_readable",
       "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1797209777.083696
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1797209737.0674956
       }
     },
     {
@@ -270,8 +270,8 @@
       "checked_at": 1796862695.951523,
       "status": "api_readable",
       "playback": {
-        "stage": "identity_unverified",
-        "checked_at": 1797209777.083696
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1797209737.0674956
       }
     },
     {
@@ -427,7 +427,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797145114.9290233,
+      "checked_at": 1797232018.1785417,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -498,11 +498,11 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797145104.9353685,
+      "checked_at": 1797232012.406019,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797121418.8639882
+        "stage": "segments_slow",
+        "checked_at": 1797231980.436313
       }
     },
     {
@@ -544,8 +544,8 @@
       "checked_at": 1797166827.5213144,
       "status": "api_readable",
       "playback": {
-        "stage": "sample_incomplete",
-        "checked_at": 1797209777.083696
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1797209737.0674956
       }
     },
     {
@@ -687,8 +687,8 @@
       "checked_at": 1796840964.945577,
       "status": "api_failed",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797121418.8639882
+        "stage": "identity_unverified",
+        "checked_at": 1797231980.436313
       }
     },
     {
@@ -717,8 +717,8 @@
       "checked_at": 1797188556.457912,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1796812787.7217376
+        "stage": "segments_fast",
+        "checked_at": 1797231980.436313
       }
     },
     {
@@ -746,8 +746,8 @@
       "checked_at": 1796851832.6209857,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797143526.5240915
+        "stage": "segments_slow",
+        "checked_at": 1797231980.436313
       }
     },
     {
@@ -796,8 +796,8 @@
       "checked_at": 1797188551.959208,
       "status": "api_readable",
       "playback": {
-        "stage": "sequence_gaps",
-        "checked_at": 1797209777.083696
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1797209737.0674956
       }
     },
     {
@@ -1072,7 +1072,7 @@
         23
       ],
       "disabled": false,
-      "checked_at": 1796793884.2957962,
+      "checked_at": 1797232021.924441,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1092,7 +1092,7 @@
         23
       ],
       "disabled": false,
-      "checked_at": 1796788467.1969638,
+      "checked_at": 1797232020.927087,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2008,14 +2008,14 @@
       "title": "52liulian/tvapp_store",
       "note": "应用、教程、TVBox与直播接口汇总；适合找线索，不安装第三方APK。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1796710629.042555,
+        "status": "fetch_failed",
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 0,
-        "reference_links": 31
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1796710629.042555
+      "status": "fetch_failed",
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 25,
@@ -2024,14 +2024,14 @@
       "title": "CCSH/IPTV",
       "note": "直播、EPG、台标采集项目；频道归一和黑白名单思路可参考，上游测速不代表HP。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "status": "fetch_failed",
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1796797514.1151133
+      "status": "fetch_failed",
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 26,
@@ -2041,13 +2041,13 @@
       "note": "发布主站ymck.pro和备用ymck.me、ymck.xyz，保留发布页并关联实际站点。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 3,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796797514.1151133
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 27,
@@ -2057,13 +2057,13 @@
       "note": "综合导航，原影视锚点保留，只采影视范围；不能把AI、生活工具或推广链接当片源。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1796797514.1151133,
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796797514.1151133
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 28,
@@ -2072,14 +2072,14 @@
       "title": "tushen6/Tomorrow",
       "note": "多仓/单仓TVBox与影视仓配置；只解析公开配置数据，不加载JAR、Python或JS爬虫。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "status": "fetch_failed",
+        "checked_at": 1797232036.5693762,
         "documents": 2,
-        "sites": 9,
-        "reference_links": 7
+        "sites": 0,
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1796797514.1151133
+      "status": "fetch_failed",
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 29,
@@ -2089,13 +2089,13 @@
       "note": "可自建Next.js聚合播放器，空壳无内置源；不能直接放GitHub Pages替代HP检测。去广告仅删不连续标签；LICENSE为CC BY-NC-SA 4.0，与README的MIT徽章不一致。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796797514.1151133
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 30,
@@ -2105,13 +2105,13 @@
       "note": "TOMATOX和ZY Player资源API清单，含XML格式；接口通过不等于当前JSON插件直接兼容。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "checked_at": 1797232036.5693762,
         "documents": 2,
-        "sites": 50,
-        "reference_links": 0
+        "sites": 144,
+        "reference_links": 2
       },
       "status": "readable",
-      "checked_at": 1796797514.1151133
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 31,
@@ -2120,14 +2120,14 @@
       "title": "jiaoshoushui/TVBox-",
       "note": "README中的单仓/多仓入口索引，不是检测程序；只登记配置地址。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "status": "fetch_failed",
+        "checked_at": 1797232036.5693762,
         "documents": 1,
         "sites": 0,
-        "reference_links": 18
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1796797514.1151133
+      "status": "fetch_failed",
+      "checked_at": 1797232036.5693762
     },
     {
       "id": 32,
@@ -2292,65 +2292,35 @@
   ],
   "tests": [
     {
-      "name": "最大",
+      "name": "金鹰",
       "identity": true,
       "coverage": "sampled",
-      "encryption": "none",
-      "complete_sequence": true,
-      "missing": [],
-      "segments": 2,
-      "segments_fast": false,
-      "decode": "not_tested",
-      "same_media_as": null,
-      "checked_at": 1797209777.083696,
-      "stable": false
-    },
-    {
-      "name": "牛牛",
-      "identity": true,
-      "coverage": "sampled",
-      "encryption": "none",
+      "encryption": "AES-128",
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
       "segments_fast": true,
-      "decode": "sample_passed",
-      "same_media_as": null,
-      "checked_at": 1797209777.083696,
-      "stable": false
-    },
-    {
-      "name": "鸭鸭",
-      "identity": true,
-      "coverage": "not_tested",
-      "encryption": "unknown",
-      "complete_sequence": false,
-      "missing": [
-        11
-      ],
-      "segments": 0,
-      "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1797209777.083696,
+      "checked_at": 1797231980.436313,
       "stable": false
     },
     {
-      "name": "天涯影视",
+      "name": "茅台",
       "identity": true,
       "coverage": "sampled",
-      "encryption": "none",
+      "encryption": "AES-128",
       "complete_sequence": true,
       "missing": [],
       "segments": 2,
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1797209777.083696,
+      "checked_at": 1797231980.436313,
       "stable": false
     },
     {
-      "name": "极速",
+      "name": "量子",
       "identity": false,
       "coverage": "not_tested",
       "encryption": "unknown",
@@ -2360,21 +2330,49 @@
       "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1797209777.083696,
+      "checked_at": 1797231980.436313,
       "stable": false
     },
     {
-      "name": "虎牙",
+      "name": "闪电",
       "identity": true,
-      "coverage": "probe_failed",
-      "encryption": "AES-128",
+      "coverage": "sampled",
+      "encryption": "none",
       "complete_sequence": true,
       "missing": [],
-      "segments": 1,
-      "segments_fast": true,
+      "segments": 2,
+      "segments_fast": false,
       "decode": "not_tested",
       "same_media_as": null,
-      "checked_at": 1797209777.083696,
+      "checked_at": 1797231980.436313,
+      "stable": false
+    },
+    {
+      "name": "ikun",
+      "identity": false,
+      "coverage": "not_tested",
+      "encryption": "unknown",
+      "complete_sequence": false,
+      "missing": [],
+      "segments": 0,
+      "segments_fast": false,
+      "decode": "not_tested",
+      "same_media_as": null,
+      "checked_at": 1797231980.436313,
+      "stable": false
+    },
+    {
+      "name": "索尼",
+      "identity": false,
+      "coverage": "not_tested",
+      "encryption": "unknown",
+      "complete_sequence": false,
+      "missing": [],
+      "segments": 0,
+      "segments_fast": false,
+      "decode": "not_tested",
+      "same_media_as": null,
+      "checked_at": 1797231980.436313,
       "stable": false
     },
     {
@@ -2484,12 +2482,12 @@
     "cached_site_URLs": 687,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797145157.1764295,
+    "updated_at": 1797232164.592871,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 29,
+    "readable_inputs": 25,
     "brands": 73,
     "api_hints": 38,
     "pending_brands": 589,
