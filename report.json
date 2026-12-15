@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797232164.5979362,
   "detected_at": 1797276021.228262,
-  "health_checked_at": 1797291793.2846987,
-  "last_attempt_at": 1797292460.0382316,
+  "health_checked_at": 1797293604.6338685,
+  "last_attempt_at": 1797294318.0599828,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -642,30 +642,6 @@
       }
     },
     {
-      "name": "量子",
-      "urls": [
-        "https://lzizy1.com/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        16,
-        18,
-        36,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1796840964.945577,
-      "status": "api_failed",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797231891.3743992
-      }
-    },
-    {
       "name": "金鹰",
       "urls": [
         "https://jyzyapi.com/provide/vod/"
@@ -1170,26 +1146,6 @@
       "disabled": false,
       "checked_at": 1797188559.5867786,
       "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "创享影视",
-      "urls": [
-        "https://ys.cxkjg.cn/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21
-      ],
-      "disabled": false,
-      "checked_at": 1796819231.8214478,
-      "status": "homepage_failed",
       "playback": {
         "stage": "web_unadapted",
         "checked_at": null
@@ -2462,9 +2418,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 25,
-    "brands": 72,
-    "api_hints": 37,
-    "pending_brands": 590,
+    "brands": 70,
+    "api_hints": 36,
+    "pending_brands": 592,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
