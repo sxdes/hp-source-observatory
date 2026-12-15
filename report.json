@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1797232164.5979362,
+  "generated_at": 1797319103.7102458,
   "detected_at": 1797297985.003547,
-  "health_checked_at": 1797317153.5499969,
-  "last_attempt_at": 1797316408.3347573,
+  "health_checked_at": 1797318969.8661005,
+  "last_attempt_at": 1797318251.5734518,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -401,7 +401,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797232018.1785417,
+      "checked_at": 1797318959.7060375,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -472,7 +472,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797232012.406019,
+      "checked_at": 1797318952.3972428,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -1002,8 +1002,8 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796804741.9512231,
-      "status": "homepage_readable",
+      "checked_at": 1797318965.6207085,
+      "status": "homepage_failed",
       "playback": {
         "stage": "web_unadapted",
         "checked_at": null
@@ -1165,7 +1165,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1796804748.0316727,
+      "checked_at": 1797318967.2794209,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2067,13 +2067,13 @@
       "note": "大型历史配置混合仓；适合提取采集API，跳过成人配置、令牌文件、脚本和二进制。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796797514.1151133,
+        "checked_at": 1797318969.8694713,
         "documents": 2,
-        "sites": 17,
+        "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796797514.1151133
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 33,
@@ -2083,13 +2083,13 @@
       "note": "VOD API与XPTV执行型扩展混合；仅提取HTTP采集API，不运行扩展。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 1,
         "sites": 35,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 34,
@@ -2098,14 +2098,14 @@
       "title": "s14685/tv",
       "note": "TVBox单仓/多仓及直播混合配置，适合配置索引和公开API线索，不能整包接入。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1796884439.100755,
+        "status": "fetch_failed",
+        "checked_at": 1797318969.8694713,
         "documents": 2,
-        "sites": 101,
-        "reference_links": 58
+        "sites": 0,
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1796884439.100755
+      "status": "fetch_failed",
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 35,
@@ -2115,13 +2115,13 @@
       "note": "8份直播列表加README，当前树未提供采集验证脚本；适合直播参考，重复链接已合并。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 36,
@@ -2131,13 +2131,13 @@
       "note": "历史Box配置与多仓清单；只取公开数据，README的DNS修改建议不作为操作指令。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 2,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 37,
@@ -2147,13 +2147,13 @@
       "note": "影视网站入口导航，跳转页只解出公开目标地址，拒绝邀请码、解析器和下载广告。 Chrome按网站分组读取127条，缓存69个在线网站地址及57个其他参考；这不是HP可达证明。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 38,
@@ -2163,13 +2163,13 @@
       "note": "手工维护的IPv4/IPv6直播列表；运营商和地区会影响可用性，保留为直播参考。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 39,
@@ -2179,13 +2179,13 @@
       "note": "Electron电影收藏/磁力抓取和TMDB元数据；可借鉴解析、离线缓存、去重。现有窗口关闭sandbox/webSecurity，不直接部署为HP守护；未读.env。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797318969.8694713,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797318969.8694713
     },
     {
       "id": 40,
@@ -2412,12 +2412,12 @@
     "cached_site_URLs": 687,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797232164.592871,
+    "updated_at": 1797319103.705169,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 25,
+    "readable_inputs": 24,
     "brands": 70,
     "api_hints": 36,
     "pending_brands": 592,
