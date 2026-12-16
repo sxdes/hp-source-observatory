@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1797319103.7102458,
+  "generated_at": 1797405935.2685688,
   "detected_at": 1797386252.741257,
-  "health_checked_at": 1797404112.4339535,
-  "last_attempt_at": 1797404529.8724103,
+  "health_checked_at": 1797405913.0371737,
+  "last_attempt_at": 1797406373.2563238,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -156,7 +156,8 @@
         30,
         32,
         34,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1796884421.556973,
@@ -209,7 +210,8 @@
         32,
         33,
         34,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1796864504.4655278,
@@ -398,7 +400,8 @@
         30,
         32,
         34,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1797395042.3792825,
@@ -427,7 +430,8 @@
         32,
         33,
         34,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1796927872.3665967,
@@ -490,7 +494,8 @@
       "verification": "api",
       "origin_ids": [
         2,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1797166827.5213144,
@@ -739,7 +744,8 @@
       "verification": "resource_page",
       "origin_ids": [
         20,
-        41
+        41,
+        6
       ],
       "disabled": false,
       "checked_at": 1796844596.890301,
@@ -1535,7 +1541,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796971348.5174644
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 2,
@@ -1551,7 +1557,7 @@
         "reference_links": 0
       },
       "status": "connector_seed_cached",
-      "checked_at": 1796971348.5174644
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 3,
@@ -1567,7 +1573,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1796971348.5174644
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 4,
@@ -1582,8 +1588,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1796971348.5174644
+      "status": "readable",
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 5,
@@ -1599,7 +1605,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796971348.5174644
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 6,
@@ -1614,8 +1620,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1796971348.5174644
+      "status": "readable",
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 7,
@@ -2153,13 +2159,13 @@
       "note": "用户提供的导航入口，保留以便失效时重抓；分类内容由实际页面核实，不以URL数字推断。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796884439.100755,
+        "checked_at": 1797405913.0405881,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796884439.100755
+      "checked_at": 1797405913.0405881
     },
     {
       "id": 41,
@@ -2169,13 +2175,13 @@
       "note": "实际页面已核实为资源采集分类；只从正文提取普通资源站，保留来源与详情地址，不采页脚推广。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1796971348.5174644,
+        "checked_at": 1797405913.0405881,
         "documents": 1,
         "sites": 42,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1796971348.5174644
+      "checked_at": 1797405913.0405881
     }
   ],
   "tests": [
@@ -2370,12 +2376,12 @@
     "cached_site_URLs": 687,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797319103.705169,
+    "updated_at": 1797405914.68487,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 24,
+    "readable_inputs": 26,
     "brands": 68,
     "api_hints": 35,
     "pending_brands": 594,
