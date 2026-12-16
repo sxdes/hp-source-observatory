@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797319103.7102458,
   "detected_at": 1797386252.741257,
-  "health_checked_at": 1797400495.3555388,
-  "last_attempt_at": 1797400890.4773893,
+  "health_checked_at": 1797402298.2844722,
+  "last_attempt_at": 1797402702.4171937,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -477,28 +477,6 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1797320110.7338579
-      }
-    },
-    {
-      "name": "茅台资源",
-      "urls": [
-        "https://caiji.maotaizy.cc/api.php/provide/vod"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        28,
-        32,
-        13
-      ],
-      "disabled": false,
-      "checked_at": 1797253755.828061,
-      "status": "api_failed",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797275992.7622142
       }
     },
     {
@@ -2398,9 +2376,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 24,
-    "brands": 69,
-    "api_hints": 36,
-    "pending_brands": 593,
+    "brands": 68,
+    "api_hints": 35,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
