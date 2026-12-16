@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797405935.2685688,
   "detected_at": 1797430170.025278,
-  "health_checked_at": 1797438530.1056676,
-  "last_attempt_at": 1797437508.8209906,
+  "health_checked_at": 1797440349.6031277,
+  "last_attempt_at": 1797439367.8678794,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1151,27 +1151,6 @@
       ],
       "disabled": false,
       "checked_at": 1797416782.4553065,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "大米星球",
-      "urls": [
-        "https://www.dmxq.fun/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        20,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1797395047.7976642,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2348,9 +2327,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 26,
-    "brands": 67,
+    "brands": 66,
     "api_hints": 35,
-    "pending_brands": 595,
+    "pending_brands": 596,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
