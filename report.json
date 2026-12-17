@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797405935.2685688,
   "detected_at": 1797452226.379556,
-  "health_checked_at": 1797467546.178206,
-  "last_attempt_at": 1797466955.221583,
+  "health_checked_at": 1797469324.0694392,
+  "last_attempt_at": 1797468814.1293082,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -214,7 +214,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1796864504.4655278,
+      "checked_at": 1797469318.2849193,
       "status": "api_readable",
       "playback": {
         "stage": "segments_fast",
@@ -290,6 +290,26 @@
       "playback": {
         "stage": "decoded_sample",
         "checked_at": 1797297952.4494195
+      }
+    },
+    {
+      "name": "滴滴资源",
+      "urls": [
+        "https://api.ddapi.cc/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        34
+      ],
+      "disabled": false,
+      "checked_at": 1797469316.2354121,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
       }
     },
     {
@@ -607,6 +627,31 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1797386221.9627743
+      }
+    },
+    {
+      "name": "魔都",
+      "urls": [
+        "https://caiji.moduapi.cc/api.php/provide/vod"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        28,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1797469312.3581176,
+      "status": "api_readable",
+      "playback": {
+        "stage": "segments_slow",
+        "checked_at": 1795172485.356886
       }
     },
     {
@@ -1173,7 +1218,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796864508.7654228,
+      "checked_at": 1797469321.7538483,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1358,7 +1403,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1796864507.399401,
+      "checked_at": 1797469320.4757721,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2242,9 +2287,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 26,
-    "brands": 62,
-    "api_hints": 31,
-    "pending_brands": 600,
+    "brands": 64,
+    "api_hints": 33,
+    "pending_brands": 598,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
