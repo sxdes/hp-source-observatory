@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797492958.864976,
   "detected_at": 1797518440.516071,
-  "health_checked_at": 1797532732.964494,
-  "last_attempt_at": 1797533083.0503964,
+  "health_checked_at": 1797534548.1568992,
+  "last_attempt_at": 1797534941.9390404,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -943,6 +943,26 @@
       ],
       "disabled": false,
       "checked_at": 1797340695.8186688,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "SA视频",
+      "urls": [
+        "https://www.lsjys11.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        21
+      ],
+      "disabled": false,
+      "checked_at": 1797534532.4040864,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2289,9 +2309,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 26,
-    "brands": 65,
+    "brands": 66,
     "api_hints": 34,
-    "pending_brands": 597,
+    "pending_brands": 596,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
