@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797405935.2685688,
   "detected_at": 1797452226.379556,
-  "health_checked_at": 1797465724.9202776,
-  "last_attempt_at": 1797465112.0406413,
+  "health_checked_at": 1797467546.178206,
+  "last_attempt_at": 1797466955.221583,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -27,7 +27,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1796862699.0879872,
+      "checked_at": 1797467502.6329925,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -252,31 +252,6 @@
       }
     },
     {
-      "name": "极速",
-      "urls": [
-        "https://jszyapi.com/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        16,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1796862695.951523,
-      "status": "api_readable",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797386221.9627743
-      }
-    },
-    {
       "name": "桃花资源",
       "urls": [
         "https://thzy1.me/api.php/provide/vod/"
@@ -315,26 +290,6 @@
       "playback": {
         "stage": "decoded_sample",
         "checked_at": 1797297952.4494195
-      }
-    },
-    {
-      "name": "滴滴资源",
-      "urls": [
-        "https://api.ddapi.cc/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        34
-      ],
-      "disabled": false,
-      "checked_at": 1796862705.26996,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
       }
     },
     {
@@ -652,31 +607,6 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1797386221.9627743
-      }
-    },
-    {
-      "name": "魔都",
-      "urls": [
-        "https://caiji.moduapi.cc/api.php/provide/vod"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        28,
-        32,
-        33,
-        34,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1796862701.6429372,
-      "status": "api_readable",
-      "playback": {
-        "stage": "segments_slow",
-        "checked_at": 1795172485.356886
       }
     },
     {
@@ -2312,9 +2242,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 26,
-    "brands": 65,
-    "api_hints": 34,
-    "pending_brands": 597,
+    "brands": 62,
+    "api_hints": 31,
+    "pending_brands": 600,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
