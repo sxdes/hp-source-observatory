@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797492958.864976,
   "detected_at": 1797540426.875397,
-  "health_checked_at": 1797552647.3045323,
-  "last_attempt_at": 1797553157.229158,
+  "health_checked_at": 1797554475.4397182,
+  "last_attempt_at": 1797555000.2253618,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -340,27 +340,6 @@
       "playback": {
         "stage": "not_tested",
         "checked_at": null
-      }
-    },
-    {
-      "name": "爱奇艺资源站",
-      "urls": [
-        "https://iqiyizyapi.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        41
-      ],
-      "disabled": false,
-      "checked_at": 1797547210.1295137,
-      "status": "api_failed",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797430119.371514
       }
     },
     {
@@ -1351,7 +1330,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1796949613.79695,
+      "checked_at": 1797554452.3930957,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2337,9 +2316,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 26,
-    "brands": 66,
-    "api_hints": 34,
-    "pending_brands": 596,
+    "brands": 65,
+    "api_hints": 33,
+    "pending_brands": 597,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
