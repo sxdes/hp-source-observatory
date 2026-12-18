@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1797492958.864976,
+  "generated_at": 1797579906.6515675,
   "detected_at": 1797562411.91398,
-  "health_checked_at": 1797578036.3963144,
-  "last_attempt_at": 1797576995.7280858,
+  "health_checked_at": 1797579859.9620514,
+  "last_attempt_at": 1797578824.0694413,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1699,7 +1699,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797058236.0766828
+      "checked_at": 1797579859.965479
     },
     {
       "id": 16,
@@ -1715,7 +1715,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 17,
@@ -1731,7 +1731,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 18,
@@ -1747,7 +1747,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 19,
@@ -1763,7 +1763,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 20,
@@ -1773,13 +1773,13 @@
       "note": "两配置只作数据提取，167条已完成HP检查。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797145121.8839898,
+        "checked_at": 1797579859.965479,
         "documents": 1,
         "sites": 167,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 21,
@@ -1789,13 +1789,13 @@
       "note": "CC BY 4.0精选参考，128条中只提取普通影视公开网站；HP独立验证，不采信无广告宣传。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797145121.8839898,
+        "checked_at": 1797579859.965479,
         "documents": 1,
         "sites": 51,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 22,
@@ -1811,7 +1811,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797145121.8839898
+      "checked_at": 1797579859.965479
     },
     {
       "id": 23,
@@ -2310,7 +2310,7 @@
     "cached_site_URLs": 687,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797405914.68487,
+    "updated_at": 1797579899.4018214,
     "media_fetched": false
   },
   "counts": {
