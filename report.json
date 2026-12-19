@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797666828.8187907,
   "detected_at": 1797716387.863603,
-  "health_checked_at": 1797719278.8164973,
-  "last_attempt_at": 1797718214.7642877,
+  "health_checked_at": 1797721092.980282,
+  "last_attempt_at": 1797720073.972775,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -27,7 +27,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797634173.6947541,
+      "checked_at": 1797721076.5220642,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -170,7 +170,7 @@
     {
       "name": "天涯影视",
       "urls": [
-        "https://tyyszy.com/api.php/provide/vod"
+        "https://tyyszyapi.com/api.php/provide/vod/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -183,7 +183,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797123395.3026874,
+      "checked_at": 1797721078.3892703,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -601,7 +601,7 @@
         28
       ],
       "disabled": false,
-      "checked_at": 1797634171.32537,
+      "checked_at": 1797721072.3688905,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1391,7 +1391,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1797145117.9463744,
+      "checked_at": 1797721080.9825828,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
