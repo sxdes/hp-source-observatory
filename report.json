@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797666828.8187907,
   "detected_at": 1797738538.965832,
-  "health_checked_at": 1797748292.4964023,
-  "last_attempt_at": 1797747676.5225415,
+  "health_checked_at": 1797750078.7614815,
+  "last_attempt_at": 1797749504.258958,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1255,27 +1255,6 @@
       }
     },
     {
-      "name": "影猫仓库",
-      "urls": [
-        "https://www.ymck.pro/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        26
-      ],
-      "disabled": false,
-      "checked_at": 1797742824.2484913,
-      "status": "homepage_failed",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
       "name": "樱之空",
       "urls": [
         "https://skr.skr1.cc:666/"
@@ -2336,9 +2315,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 28,
-    "brands": 66,
+    "brands": 65,
     "api_hints": 33,
-    "pending_brands": 596,
+    "pending_brands": 597,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
