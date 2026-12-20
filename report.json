@@ -3,8 +3,8 @@
   "generated_at": 1797753821.4597077,
   "detected_at": 1797804592.662966,
   "health_checked_at": 1797789915.537851,
-  "last_attempt_at": 1797804569.5293896,
-  "last_attempt": "completed",
+  "last_attempt_at": 1797806397.2792213,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
