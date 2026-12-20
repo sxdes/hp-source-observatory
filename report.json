@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1797666828.8187907,
+  "generated_at": 1797753821.4597077,
   "detected_at": 1797738538.965832,
-  "health_checked_at": 1797751897.2254584,
-  "last_attempt_at": 1797751363.1605337,
+  "health_checked_at": 1797753700.6187851,
+  "last_attempt_at": 1797753222.1739624,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1948,13 +1948,13 @@
       "note": "README中的单仓/多仓入口索引，不是检测程序；只登记配置地址。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797232036.5693762,
+        "checked_at": 1797753700.6222198,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797232036.5693762
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 32,
@@ -1963,14 +1963,14 @@
       "title": "lllrrr2/TVBOX-franksun1211",
       "note": "大型历史配置混合仓；适合提取采集API，跳过成人配置、令牌文件、脚本和二进制。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1797318969.8694713,
+        "status": "fetch_failed",
+        "checked_at": 1797753700.6222198,
         "documents": 2,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1797318969.8694713
+      "status": "fetch_failed",
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 33,
@@ -1980,13 +1980,13 @@
       "note": "VOD API与XPTV执行型扩展混合；仅提取HTTP采集API，不运行扩展。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797318969.8694713,
+        "checked_at": 1797753700.6222198,
         "documents": 1,
         "sites": 35,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797318969.8694713
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 34,
@@ -1995,14 +1995,14 @@
       "title": "s14685/tv",
       "note": "TVBox单仓/多仓及直播混合配置，适合配置索引和公开API线索，不能整包接入。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797318969.8694713,
+        "status": "data_read",
+        "checked_at": 1797753700.6222198,
         "documents": 2,
-        "sites": 0,
+        "sites": 34,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1797318969.8694713
+      "status": "readable",
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 35,
@@ -2012,13 +2012,13 @@
       "note": "8份直播列表加README，当前树未提供采集验证脚本；适合直播参考，重复链接已合并。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797318969.8694713,
+        "checked_at": 1797753700.6222198,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797318969.8694713
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 36,
@@ -2027,14 +2027,14 @@
       "title": "liu673cn/box",
       "note": "历史Box配置与多仓清单；只取公开数据，README的DNS修改建议不作为操作指令。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797318969.8694713,
+        "status": "data_read",
+        "checked_at": 1797753700.6222198,
         "documents": 2,
-        "sites": 0,
-        "reference_links": 0
+        "sites": 28,
+        "reference_links": 31
       },
-      "status": "fetch_failed",
-      "checked_at": 1797318969.8694713
+      "status": "readable",
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 37,
@@ -2043,14 +2043,14 @@
       "title": "XXS · 影视导航大全",
       "note": "影视网站入口导航，跳转页只解出公开目标地址，拒绝邀请码、解析器和下载广告。 Chrome按网站分组读取127条，缓存69个在线网站地址及57个其他参考；这不是HP可达证明。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1797318969.8694713,
+        "status": "fetch_failed",
+        "checked_at": 1797753700.6222198,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1797318969.8694713
+      "status": "fetch_failed",
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 38,
@@ -2060,13 +2060,13 @@
       "note": "手工维护的IPv4/IPv6直播列表；运营商和地区会影响可用性，保留为直播参考。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797318969.8694713,
+        "checked_at": 1797753700.6222198,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797318969.8694713
+      "checked_at": 1797753700.6222198
     },
     {
       "id": 39,
@@ -2306,10 +2306,10 @@
     "new_approvals": 0
   },
   "discovery": {
-    "cached_site_URLs": 687,
+    "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797666827.1704233,
+    "updated_at": 1797753821.419323,
     "media_fetched": false
   },
   "counts": {
