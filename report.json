@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797840631.5059943,
   "detected_at": 1797848808.636953,
-  "health_checked_at": 1797858738.1455848,
-  "last_attempt_at": 1797857977.0254393,
+  "health_checked_at": 1797860546.25751,
+  "last_attempt_at": 1797859820.320994,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1275,6 +1275,26 @@
       }
     },
     {
+      "name": "毒舌电影",
+      "urls": [
+        "https://www.dushe3.app/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1797860539.260278,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "注视影视",
       "urls": [
         "https://gaze.red/"
@@ -2260,9 +2280,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 28,
-    "brands": 63,
+    "brands": 64,
     "api_hints": 32,
-    "pending_brands": 599,
+    "pending_brands": 598,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
