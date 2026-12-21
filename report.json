@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797753821.4597077,
   "detected_at": 1797804592.662966,
-  "health_checked_at": 1797813428.0653496,
-  "last_attempt_at": 1797813770.1768467,
+  "health_checked_at": 1797815272.3123024,
+  "last_attempt_at": 1797815597.7443914,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1416,26 +1416,6 @@
         "stage": "web_unadapted",
         "checked_at": null
       }
-    },
-    {
-      "name": "饭搭子影视",
-      "urls": [
-        "https://fdzys.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21
-      ],
-      "disabled": false,
-      "checked_at": 1797786282.1456354,
-      "status": "homepage_failed",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
     }
   ],
   "inputs": [
@@ -2294,9 +2274,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 28,
-    "brands": 64,
+    "brands": 63,
     "api_hints": 32,
-    "pending_brands": 598,
+    "pending_brands": 599,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
