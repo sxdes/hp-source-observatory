@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1797927638.9959512,
   "detected_at": 1797937150.386246,
-  "health_checked_at": 1797938449.8594067,
-  "last_attempt_at": 1797938971.9395912,
+  "health_checked_at": 1797940281.0938427,
+  "last_attempt_at": 1797940815.129269,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -439,7 +439,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797853290.9378042,
+      "checked_at": 1797940252.3603644,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -560,7 +560,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797853295.921038,
+      "checked_at": 1797940258.4556773,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -674,7 +674,7 @@
     {
       "name": "鸭鸭",
       "urls": [
-        "https://cj.yayazy.net/api.php/provide/vod"
+        "https://cj.yayazy.net/api.php/provide/vod/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -689,7 +689,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797362431.0602,
+      "checked_at": 1797940264.0212028,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -848,7 +848,7 @@
         1
       ],
       "disabled": false,
-      "checked_at": 1797362435.4832227,
+      "checked_at": 1797940267.4938352,
       "status": "publication_verified",
       "playback": {
         "stage": "web_unadapted",
