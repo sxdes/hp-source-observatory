@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1797927638.9959512,
   "detected_at": 1797937150.386246,
-  "health_checked_at": 1797940281.0938427,
+  "health_checked_at": 1797942076.330427,
   "last_attempt_at": 1797940815.129269,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -799,6 +799,26 @@
       "disabled": false,
       "checked_at": 1797525490.0675921,
       "status": "api_failed",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "🚀精东",
+      "urls": [
+        "http://chujia.cc/api.php/provide/vod/from/m3u8/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        23
+      ],
+      "disabled": false,
+      "checked_at": 1797942069.2720695,
+      "status": "api_readable",
       "playback": {
         "stage": "not_tested",
         "checked_at": null
@@ -2329,9 +2349,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 28,
-    "brands": 66,
-    "api_hints": 33,
-    "pending_brands": 596,
+    "brands": 67,
+    "api_hints": 34,
+    "pending_brands": 595,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
