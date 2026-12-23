@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1798016375.6922479,
   "detected_at": 1798003383.51153,
-  "health_checked_at": 1798019957.8298612,
+  "health_checked_at": 1798021775.356295,
   "last_attempt_at": 1798018106.942087,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -1200,27 +1200,6 @@
       }
     },
     {
-      "name": "嘀嗒影视",
-      "urls": [
-        "https://www.didahd.xyz/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1797983747.067693,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
       "name": "太乙电影",
       "urls": [
         "https://ww96.taiee.xyz/"
@@ -2405,9 +2384,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 27,
-    "brands": 69,
+    "brands": 68,
     "api_hints": 34,
-    "pending_brands": 593,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
