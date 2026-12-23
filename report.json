@@ -3,7 +3,7 @@
   "generated_at": 1797927638.9959512,
   "detected_at": 1798003383.51153,
   "health_checked_at": 1798005482.0060186,
-  "last_attempt_at": 1798010764.930072,
+  "last_attempt_at": 1798012592.6604064,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -400,8 +400,8 @@
       "checked_at": 1797525485.0856273,
       "status": "api_readable",
       "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1797408185.6787915
+        "stage": "not_tested",
+        "checked_at": null
       }
     },
     {
