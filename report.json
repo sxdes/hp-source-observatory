@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1797927638.9959512,
+  "generated_at": 1798016375.6922479,
   "detected_at": 1798003383.51153,
-  "health_checked_at": 1798005482.0060186,
-  "last_attempt_at": 1798014451.8302946,
+  "health_checked_at": 1798016329.1671722,
+  "last_attempt_at": 1798016294.9521806,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1770,7 +1770,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797492906.5608149
+      "checked_at": 1798016329.17057
     },
     {
       "id": 15,
@@ -1786,7 +1786,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 16,
@@ -1802,7 +1802,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 17,
@@ -1818,7 +1818,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 18,
@@ -1834,7 +1834,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 19,
@@ -1850,7 +1850,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 20,
@@ -1860,13 +1860,13 @@
       "note": "两配置只作数据提取，167条已完成HP检查。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797579859.965479,
+        "checked_at": 1798016329.17057,
         "documents": 1,
         "sites": 167,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797579859.965479
+      "checked_at": 1798016329.17057
     },
     {
       "id": 21,
@@ -1875,14 +1875,14 @@
       "title": "laoma528/awesome-zhuiju-free",
       "note": "CC BY 4.0精选参考，128条中只提取普通影视公开网站；HP独立验证，不采信无广告宣传。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1797579859.965479,
+        "status": "fetch_failed",
+        "checked_at": 1798016329.17057,
         "documents": 1,
-        "sites": 51,
+        "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1797579859.965479
+      "status": "fetch_failed",
+      "checked_at": 1798016329.17057
     },
     {
       "id": 22,
@@ -2399,12 +2399,12 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1797840615.1060698,
+    "updated_at": 1798016371.228845,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 28,
+    "readable_inputs": 27,
     "brands": 69,
     "api_hints": 34,
     "pending_brands": 593,
