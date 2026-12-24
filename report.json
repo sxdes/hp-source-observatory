@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798016375.6922479,
+  "generated_at": 1798105134.8998601,
   "detected_at": 1798091783.575366,
-  "health_checked_at": 1798101480.7675526,
-  "last_attempt_at": 1798102803.320691,
+  "health_checked_at": 1798105097.331423,
+  "last_attempt_at": 1798104615.0443428,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1150,6 +1150,26 @@
       }
     },
     {
+      "name": "千千影视",
+      "urls": [
+        "https://www.qqys01.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1798105086.0406857,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "可可影视",
       "urls": [
         "https://www.kkys14.com/"
@@ -1847,7 +1867,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797699355.165348
+      "checked_at": 1798105097.334789
     },
     {
       "id": 23,
@@ -1857,13 +1877,13 @@
       "note": "历史TVBox配置参考，98个小JSON/JSONC已数据提取，不加载执行型规则。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 2,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 24,
@@ -1873,13 +1893,13 @@
       "note": "应用、教程、TVBox与直播接口汇总；适合找线索，不安装第三方APK。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 1,
         "sites": 0,
         "reference_links": 31
       },
       "status": "readable",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 25,
@@ -1888,14 +1908,14 @@
       "title": "CCSH/IPTV",
       "note": "直播、EPG、台标采集项目；频道归一和黑白名单思路可参考，上游测速不代表HP。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797666778.233981,
+        "status": "data_read",
+        "checked_at": 1798105097.334789,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1797666778.233981
+      "status": "readable",
+      "checked_at": 1798105097.334789
     },
     {
       "id": 26,
@@ -1905,13 +1925,13 @@
       "note": "发布主站ymck.pro和备用ymck.me、ymck.xyz，保留发布页并关联实际站点。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 1,
         "sites": 3,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 27,
@@ -1921,13 +1941,13 @@
       "note": "综合导航，原影视锚点保留，只采影视范围；不能把AI、生活工具或推广链接当片源。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 28,
@@ -1937,13 +1957,13 @@
       "note": "多仓/单仓TVBox与影视仓配置；只解析公开配置数据，不加载JAR、Python或JS爬虫。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 2,
-        "sites": 0,
-        "reference_links": 0
+        "sites": 9,
+        "reference_links": 7
       },
       "status": "readable",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 29,
@@ -1953,13 +1973,13 @@
       "note": "可自建Next.js聚合播放器，空壳无内置源；不能直接放GitHub Pages替代HP检测。去广告仅删不连续标签；LICENSE为CC BY-NC-SA 4.0，与README的MIT徽章不一致。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798105097.334789,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798105097.334789
     },
     {
       "id": 30,
@@ -2348,15 +2368,15 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798016371.228845,
+    "updated_at": 1798105133.3706355,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 27,
-    "brands": 67,
+    "readable_inputs": 28,
+    "brands": 68,
     "api_hints": 33,
-    "pending_brands": 595,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 0,
     "stable_sources": 0
