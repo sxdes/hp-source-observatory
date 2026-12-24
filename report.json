@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1798016375.6922479,
   "detected_at": 1798091783.575366,
-  "health_checked_at": 1798092448.843793,
-  "last_attempt_at": 1798091728.0578449,
-  "last_attempt": "completed",
+  "health_checked_at": 1798094246.0139842,
+  "last_attempt_at": 1798093555.6552246,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -248,36 +248,6 @@
       "playback": {
         "stage": "not_tested",
         "checked_at": null
-      }
-    },
-    {
-      "name": "樱花",
-      "urls": [
-        "https://api.apiyhzy.com/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        2,
-        1,
-        5,
-        20,
-        28,
-        30,
-        32,
-        33,
-        34,
-        41,
-        6
-      ],
-      "disabled": false,
-      "checked_at": 1798092419.3088145,
-      "status": "api_failed",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1798025447.9525125
       }
     },
     {
@@ -2384,9 +2354,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 27,
-    "brands": 68,
-    "api_hints": 34,
-    "pending_brands": 594,
+    "brands": 67,
+    "api_hints": 33,
+    "pending_brands": 595,
     "health_tested": 663,
     "playable_samples": 0,
     "stable_sources": 0
