@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1798105134.8998601,
   "detected_at": 1798179961.483839,
-  "health_checked_at": 1798181169.1787577,
-  "last_attempt_at": 1798179903.9580162,
-  "last_attempt": "completed",
+  "health_checked_at": 1798183020.663896,
+  "last_attempt_at": 1798181762.7335184,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
