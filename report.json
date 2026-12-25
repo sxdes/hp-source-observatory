@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1798105134.8998601,
   "detected_at": 1798157888.553515,
-  "health_checked_at": 1798177545.4924502,
+  "health_checked_at": 1798179365.335142,
   "last_attempt_at": 1798178076.2333581,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -264,7 +264,7 @@
         30
       ],
       "disabled": false,
-      "checked_at": 1797590690.9445524,
+      "checked_at": 1798179350.8887064,
       "status": "api_readable",
       "playback": {
         "stage": "segments_fast",
@@ -430,7 +430,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1798092415.0484357,
+      "checked_at": 1798179346.8152592,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -809,7 +809,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798092412.3257778,
+      "checked_at": 1798179341.896408,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1244,7 +1244,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1797590696.0039372,
+      "checked_at": 1798179356.8862813,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
