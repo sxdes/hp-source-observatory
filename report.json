@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798192112.1319098,
   "detected_at": 1798201991.5146,
-  "health_checked_at": 1798221029.0669496,
-  "last_attempt_at": 1798220330.5287683,
+  "health_checked_at": 1798222852.318787,
+  "last_attempt_at": 1798222189.4529896,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -193,7 +193,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1798135854.9748986,
+      "checked_at": 1798222832.6809304,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -223,7 +223,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1797634175.437372,
+      "checked_at": 1798222835.0749068,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -315,7 +315,7 @@
     {
       "name": "牛牛",
       "urls": [
-        "https://api.niuniuzy.me/api.php/provide/vod/"
+        "https://api.niuniuzy.me/api.php/provide/vod"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -330,7 +330,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1797634177.2274363,
+      "checked_at": 1798222837.0575278,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -358,7 +358,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1798135852.3993254,
+      "checked_at": 1798222830.2195053,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
