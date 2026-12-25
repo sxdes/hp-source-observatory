@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798105134.8998601,
+  "generated_at": 1798192112.1319098,
   "detected_at": 1798179961.483839,
-  "health_checked_at": 1798190236.0073285,
-  "last_attempt_at": 1798189089.132545,
+  "health_checked_at": 1798192060.4418054,
+  "last_attempt_at": 1798190948.1169612,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1990,13 +1990,13 @@
       "note": "TOMATOX和ZY Player资源API清单，含XML格式；接口通过不等于当前JSON插件直接兼容。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797666778.233981,
+        "checked_at": 1798192060.4452386,
         "documents": 2,
-        "sites": 155,
-        "reference_links": 2
+        "sites": 61,
+        "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797666778.233981
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 31,
@@ -2005,14 +2005,14 @@
       "title": "jiaoshoushui/TVBox-",
       "note": "README中的单仓/多仓入口索引，不是检测程序；只登记配置地址。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797753700.6222198,
+        "status": "data_read",
+        "checked_at": 1798192060.4452386,
         "documents": 1,
         "sites": 0,
-        "reference_links": 0
+        "reference_links": 18
       },
-      "status": "fetch_failed",
-      "checked_at": 1797753700.6222198
+      "status": "readable",
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 32,
@@ -2021,14 +2021,14 @@
       "title": "lllrrr2/TVBOX-franksun1211",
       "note": "大型历史配置混合仓；适合提取采集API，跳过成人配置、令牌文件、脚本和二进制。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797753700.6222198,
+        "status": "data_read",
+        "checked_at": 1798192060.4452386,
         "documents": 2,
-        "sites": 0,
+        "sites": 17,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1797753700.6222198
+      "status": "readable",
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 33,
@@ -2038,13 +2038,13 @@
       "note": "VOD API与XPTV执行型扩展混合；仅提取HTTP采集API，不运行扩展。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797753700.6222198,
+        "checked_at": 1798192060.4452386,
         "documents": 1,
         "sites": 35,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797753700.6222198
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 34,
@@ -2054,13 +2054,13 @@
       "note": "TVBox单仓/多仓及直播混合配置，适合配置索引和公开API线索，不能整包接入。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797753700.6222198,
+        "checked_at": 1798192060.4452386,
         "documents": 2,
-        "sites": 34,
-        "reference_links": 0
+        "sites": 84,
+        "reference_links": 25
       },
       "status": "readable",
-      "checked_at": 1797753700.6222198
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 35,
@@ -2070,13 +2070,13 @@
       "note": "8份直播列表加README，当前树未提供采集验证脚本；适合直播参考，重复链接已合并。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797753700.6222198,
+        "checked_at": 1798192060.4452386,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797753700.6222198
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 36,
@@ -2086,13 +2086,13 @@
       "note": "历史Box配置与多仓清单；只取公开数据，README的DNS修改建议不作为操作指令。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797753700.6222198,
+        "checked_at": 1798192060.4452386,
         "documents": 2,
         "sites": 28,
         "reference_links": 31
       },
       "status": "readable",
-      "checked_at": 1797753700.6222198
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 37,
@@ -2101,14 +2101,14 @@
       "title": "XXS · 影视导航大全",
       "note": "影视网站入口导航，跳转页只解出公开目标地址，拒绝邀请码、解析器和下载广告。 Chrome按网站分组读取127条，缓存69个在线网站地址及57个其他参考；这不是HP可达证明。",
       "discovery": {
-        "status": "fetch_failed",
-        "checked_at": 1797753700.6222198,
+        "status": "data_read",
+        "checked_at": 1798192060.4452386,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1797753700.6222198
+      "status": "readable",
+      "checked_at": 1798192060.4452386
     },
     {
       "id": 38,
@@ -2367,12 +2367,12 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798105133.3706355,
+    "updated_at": 1798192112.1269038,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 28,
+    "readable_inputs": 31,
     "brands": 68,
     "api_hints": 33,
     "pending_brands": 594,
