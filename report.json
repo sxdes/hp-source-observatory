@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798105134.8998601,
   "detected_at": 1798157888.553515,
-  "health_checked_at": 1798164856.2989173,
-  "last_attempt_at": 1798165220.5206428,
+  "health_checked_at": 1798166712.048325,
+  "last_attempt_at": 1798167048.1169498,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -285,6 +285,27 @@
       ],
       "disabled": false,
       "checked_at": 1798027197.2432454,
+      "status": "api_readable",
+      "playback": {
+        "stage": "not_tested",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "爱奇艺资源站",
+      "urls": [
+        "https://iqiyizyapi.com/api.php/provide/vod/from/snm3u8/at/xml"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1798166658.1807902,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -2352,9 +2373,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 28,
-    "brands": 67,
-    "api_hints": 32,
-    "pending_brands": 595,
+    "brands": 68,
+    "api_hints": 33,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 0,
     "stable_sources": 0
