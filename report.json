@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798192112.1319098,
   "detected_at": 1798201991.5146,
-  "health_checked_at": 1798206555.6628513,
-  "last_attempt_at": 1798205677.8340576,
+  "health_checked_at": 1798208356.7568345,
+  "last_attempt_at": 1798207505.424742,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1191,6 +1191,27 @@
       }
     },
     {
+      "name": "大米星球",
+      "urls": [
+        "https://www.dmxq.fun/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        20,
+        37
+      ],
+      "disabled": false,
+      "checked_at": 1798208355.0756295,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
       "name": "太乙电影",
       "urls": [
         "https://ww96.taiee.xyz/"
@@ -2345,9 +2366,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 31,
-    "brands": 68,
+    "brands": 69,
     "api_hints": 33,
-    "pending_brands": 594,
+    "pending_brands": 593,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
