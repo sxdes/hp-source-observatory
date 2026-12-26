@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798192112.1319098,
+  "generated_at": 1798279010.5275586,
   "detected_at": 1798270061.269944,
-  "health_checked_at": 1798277174.8722782,
-  "last_attempt_at": 1798277312.8763835,
+  "health_checked_at": 1798278981.0591893,
+  "last_attempt_at": 1798279124.8283963,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1553,7 +1553,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 2,
@@ -1569,7 +1569,7 @@
         "reference_links": 0
       },
       "status": "connector_seed_cached",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 3,
@@ -1585,7 +1585,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 4,
@@ -1601,7 +1601,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 5,
@@ -2139,13 +2139,13 @@
       "note": "手工维护的IPv4/IPv6直播列表；运营商和地区会影响可用性，保留为直播参考。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797753700.6222198,
+        "checked_at": 1798278981.062596,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797753700.6222198
+      "checked_at": 1798278981.062596
     },
     {
       "id": 39,
@@ -2155,13 +2155,13 @@
       "note": "Electron电影收藏/磁力抓取和TMDB元数据；可借鉴解析、离线缓存、去重。现有窗口关闭sandbox/webSecurity，不直接部署为HP守护；未读.env。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1797840612.2300165,
+        "checked_at": 1798278981.062596,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 40,
@@ -2171,13 +2171,13 @@
       "note": "用户提供的导航入口，保留以便失效时重抓；分类内容由实际页面核实，不以URL数字推断。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797840612.2300165,
+        "checked_at": 1798278981.062596,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     },
     {
       "id": 41,
@@ -2187,13 +2187,13 @@
       "note": "实际页面已核实为资源采集分类；只从正文提取普通资源站，保留来源与详情地址，不采页脚推广。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1797840612.2300165,
+        "checked_at": 1798278981.062596,
         "documents": 1,
         "sites": 42,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797840612.2300165
+      "checked_at": 1798278981.062596
     }
   ],
   "tests": [
@@ -2388,7 +2388,7 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798192112.1269038,
+    "updated_at": 1798278993.9693627,
     "media_fetched": false
   },
   "counts": {
