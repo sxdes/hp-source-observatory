@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798365881.5100517,
   "detected_at": 1798380229.42645,
-  "health_checked_at": 1798394876.5443008,
-  "last_attempt_at": 1798393027.6123936,
+  "health_checked_at": 1798396643.8222811,
+  "last_attempt_at": 1798396667.3447354,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -193,7 +193,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1798309734.8503122,
+      "checked_at": 1798396638.8230355,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -388,7 +388,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1798309732.3715699,
+      "checked_at": 1798396636.5232098,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -1090,7 +1090,7 @@
         23
       ],
       "disabled": false,
-      "checked_at": 1797853301.8027048,
+      "checked_at": 1798396641.7866678,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1539,7 +1539,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1797831552.247064,
+      "checked_at": 1798396640.615497,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
