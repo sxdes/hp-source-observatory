@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798365881.5100517,
+  "generated_at": 1798452786.851058,
   "detected_at": 1798446338.613171,
-  "health_checked_at": 1798450970.4932046,
-  "last_attempt_at": 1798449949.7395358,
+  "health_checked_at": 1798452766.4666731,
+  "last_attempt_at": 1798451793.0514343,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -172,7 +172,7 @@
     {
       "name": "无尽",
       "urls": [
-        "https://api.wujinapi.me/api.php/provide/vod/"
+        "https://www.wujinzy.com/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -1775,7 +1775,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1797927612.3700204
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 14,
@@ -1790,8 +1790,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "fetch_failed",
-      "checked_at": 1798016329.17057
+      "status": "readable",
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 15,
@@ -1807,7 +1807,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 16,
@@ -1823,7 +1823,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 17,
@@ -1839,7 +1839,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 18,
@@ -1855,7 +1855,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 19,
@@ -1871,7 +1871,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 20,
@@ -1881,13 +1881,13 @@
       "note": "两配置只作数据提取，167条已完成HP检查。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798016329.17057,
+        "checked_at": 1798452766.4700935,
         "documents": 1,
         "sites": 167,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798452766.4700935
     },
     {
       "id": 21,
@@ -2418,12 +2418,12 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798278993.9693627,
+    "updated_at": 1798452782.7653496,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 31,
+    "readable_inputs": 32,
     "brands": 70,
     "api_hints": 34,
     "pending_brands": 592,
