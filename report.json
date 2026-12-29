@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798540893.131284,
   "detected_at": 1798535349.730584,
-  "health_checked_at": 1798544455.7113717,
-  "last_attempt_at": 1798544547.383944,
+  "health_checked_at": 1798546258.8759077,
+  "last_attempt_at": 1798546370.9878855,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -770,26 +770,6 @@
       ],
       "disabled": false,
       "checked_at": 1798244588.080353,
-      "status": "api_readable",
-      "playback": {
-        "stage": "not_tested",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "🚀精东",
-      "urls": [
-        "http://chujia.cc/api.php/provide/vod/from/m3u8/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        23
-      ],
-      "disabled": false,
-      "checked_at": 1797942069.2720695,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -2395,9 +2375,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 69,
-    "api_hints": 33,
-    "pending_brands": 593,
+    "brands": 68,
+    "api_hints": 32,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
