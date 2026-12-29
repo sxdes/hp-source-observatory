@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798540893.131284,
   "detected_at": 1798557461.916584,
-  "health_checked_at": 1798566107.6958458,
-  "last_attempt_at": 1798566554.094629,
+  "health_checked_at": 1798567913.5239837,
+  "last_attempt_at": 1798568374.3434787,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1437,27 +1437,6 @@
       }
     },
     {
-      "name": "片库",
-      "urls": [
-        "https://4k01.pianku.online/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        21,
-        37
-      ],
-      "disabled": false,
-      "checked_at": 1798560697.3370404,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
       "name": "独播库",
       "urls": [
         "https://www.dbku.tv/"
@@ -2367,9 +2346,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 69,
+    "brands": 68,
     "api_hints": 33,
-    "pending_brands": 593,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
