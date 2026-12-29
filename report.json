@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1798540893.131284,
   "detected_at": 1798579364.239515,
-  "health_checked_at": 1798578744.6796725,
-  "last_attempt_at": 1798579341.8435807,
-  "last_attempt": "completed",
+  "health_checked_at": 1798580568.8817847,
+  "last_attempt_at": 1798581200.5592005,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -1021,7 +1021,7 @@
         23
       ],
       "disabled": false,
-      "checked_at": 1797974684.4856997,
+      "checked_at": 1798580544.807233,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
