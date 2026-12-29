@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": 1798452786.851058,
+  "generated_at": 1798540893.131284,
   "detected_at": 1798535349.730584,
-  "health_checked_at": 1798539057.0724134,
+  "health_checked_at": 1798540850.874423,
   "last_attempt_at": 1798539033.8586679,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -1868,13 +1868,13 @@
       "note": "CC BY 4.0精选参考，128条中只提取普通影视公开网站；HP独立验证，不采信无广告宣传。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1798016329.17057,
+        "checked_at": 1798540850.8876483,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1798016329.17057
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 22,
@@ -1890,7 +1890,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798288020.9017174
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 23,
@@ -1900,13 +1900,13 @@
       "note": "历史TVBox配置参考，98个小JSON/JSONC已数据提取，不加载执行型规则。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 2,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 24,
@@ -1916,13 +1916,13 @@
       "note": "应用、教程、TVBox与直播接口汇总；适合找线索，不安装第三方APK。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 1,
         "sites": 0,
         "reference_links": 31
       },
       "status": "readable",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 25,
@@ -1932,13 +1932,13 @@
       "note": "直播、EPG、台标采集项目；频道归一和黑白名单思路可参考，上游测速不代表HP。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 26,
@@ -1948,13 +1948,13 @@
       "note": "发布主站ymck.pro和备用ymck.me、ymck.xyz，保留发布页并关联实际站点。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 1,
         "sites": 3,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 27,
@@ -1964,13 +1964,13 @@
       "note": "综合导航，原影视锚点保留，只采影视范围；不能把AI、生活工具或推广链接当片源。",
       "discovery": {
         "status": "fetch_failed",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 28,
@@ -1980,13 +1980,13 @@
       "note": "多仓/单仓TVBox与影视仓配置；只解析公开配置数据，不加载JAR、Python或JS爬虫。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798105097.334789,
+        "checked_at": 1798540850.8876483,
         "documents": 2,
-        "sites": 9,
-        "reference_links": 7
+        "sites": 0,
+        "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798105097.334789
+      "checked_at": 1798540850.8876483
     },
     {
       "id": 29,
@@ -2389,7 +2389,7 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798452782.7653496,
+    "updated_at": 1798540891.8560894,
     "media_fetched": false
   },
   "counts": {
