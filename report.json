@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1798540893.131284,
   "detected_at": 1798579364.239515,
-  "health_checked_at": 1798580568.8817847,
+  "health_checked_at": 1798582367.4941444,
   "last_attempt_at": 1798581200.5592005,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -703,7 +703,7 @@
         6
       ],
       "disabled": false,
-      "checked_at": 1798005476.699841,
+      "checked_at": 1798582362.361944,
       "status": "api_failed",
       "playback": {
         "stage": "web_unadapted",
@@ -747,7 +747,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798494438.7635112,
+      "checked_at": 1798582359.043359,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -810,7 +810,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798494436.1474133,
+      "checked_at": 1798582356.730826,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -982,26 +982,6 @@
       ],
       "disabled": false,
       "checked_at": 1798374900.0112803,
-      "status": "homepage_readable",
-      "playback": {
-        "stage": "web_unadapted",
-        "checked_at": null
-      }
-    },
-    {
-      "name": "kkys02.com",
-      "urls": [
-        "https://www.kkys02.com/"
-      ],
-      "publication_urls": [],
-      "api_count": 0,
-      "resource_verified": true,
-      "verification": "video_site",
-      "origin_ids": [
-        23
-      ],
-      "disabled": false,
-      "checked_at": 1797976494.6958332,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1409,7 +1389,7 @@
         37
       ],
       "disabled": false,
-      "checked_at": 1797983747.6981206,
+      "checked_at": 1798582361.1539044,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2374,9 +2354,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 32,
-    "brands": 68,
+    "brands": 67,
     "api_hints": 33,
-    "pending_brands": 594,
+    "pending_brands": 595,
     "health_tested": 663,
     "playable_samples": 1,
     "stable_sources": 0
