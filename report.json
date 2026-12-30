@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798540893.131284,
+  "generated_at": 1798629541.0975485,
   "detected_at": 1798623589.747051,
-  "health_checked_at": 1798625795.3781729,
-  "last_attempt_at": 1798627232.6602585,
+  "health_checked_at": 1798629404.3972847,
+  "last_attempt_at": 1798629091.3372097,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1954,14 +1954,14 @@
       "title": "djteang/OrangeTV",
       "note": "可自建Next.js聚合播放器，空壳无内置源；不能直接放GitHub Pages替代HP检测。去广告仅删不连续标签；LICENSE为CC BY-NC-SA 4.0，与README的MIT徽章不一致。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1798105097.334789,
+        "status": "fetch_failed",
+        "checked_at": 1798629404.4008327,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1798105097.334789
+      "status": "fetch_failed",
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 30,
@@ -1971,13 +1971,13 @@
       "note": "TOMATOX和ZY Player资源API清单，含XML格式；接口通过不等于当前JSON插件直接兼容。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "checked_at": 1798629404.4008327,
         "documents": 2,
-        "sites": 61,
-        "reference_links": 0
+        "sites": 144,
+        "reference_links": 2
       },
       "status": "readable",
-      "checked_at": 1798192060.4452386
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 31,
@@ -1986,14 +1986,14 @@
       "title": "jiaoshoushui/TVBox-",
       "note": "README中的单仓/多仓入口索引，不是检测程序；只登记配置地址。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "status": "fetch_failed",
+        "checked_at": 1798629404.4008327,
         "documents": 1,
         "sites": 0,
-        "reference_links": 18
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1798192060.4452386
+      "status": "fetch_failed",
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 32,
@@ -2003,13 +2003,13 @@
       "note": "大型历史配置混合仓；适合提取采集API，跳过成人配置、令牌文件、脚本和二进制。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "checked_at": 1798629404.4008327,
         "documents": 2,
         "sites": 17,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798192060.4452386
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 33,
@@ -2019,13 +2019,13 @@
       "note": "VOD API与XPTV执行型扩展混合；仅提取HTTP采集API，不运行扩展。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "checked_at": 1798629404.4008327,
         "documents": 1,
         "sites": 35,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798192060.4452386
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 34,
@@ -2035,13 +2035,13 @@
       "note": "TVBox单仓/多仓及直播混合配置，适合配置索引和公开API线索，不能整包接入。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "checked_at": 1798629404.4008327,
         "documents": 2,
-        "sites": 84,
-        "reference_links": 25
+        "sites": 51,
+        "reference_links": 33
       },
       "status": "readable",
-      "checked_at": 1798192060.4452386
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 35,
@@ -2051,13 +2051,13 @@
       "note": "8份直播列表加README，当前树未提供采集验证脚本；适合直播参考，重复链接已合并。",
       "discovery": {
         "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "checked_at": 1798629404.4008327,
         "documents": 1,
         "sites": 0,
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798192060.4452386
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 36,
@@ -2066,14 +2066,14 @@
       "title": "liu673cn/box",
       "note": "历史Box配置与多仓清单；只取公开数据，README的DNS修改建议不作为操作指令。",
       "discovery": {
-        "status": "data_read",
-        "checked_at": 1798192060.4452386,
+        "status": "fetch_failed",
+        "checked_at": 1798629404.4008327,
         "documents": 2,
-        "sites": 28,
-        "reference_links": 31
+        "sites": 0,
+        "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1798192060.4452386
+      "status": "fetch_failed",
+      "checked_at": 1798629404.4008327
     },
     {
       "id": 37,
@@ -2348,12 +2348,12 @@
     "cached_site_URLs": 700,
     "cached_reference_links": 194,
     "origins_checked": 21,
-    "updated_at": 1798540891.8560894,
+    "updated_at": 1798629541.0380483,
     "media_fetched": false
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 32,
+    "readable_inputs": 29,
     "brands": 67,
     "api_hints": 33,
     "pending_brands": 595,
