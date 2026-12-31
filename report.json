@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798629541.0975485,
   "detected_at": 1798667662.127704,
-  "health_checked_at": 1798672864.554371,
-  "last_attempt_at": 1798673185.3496144,
+  "health_checked_at": 1798674683.2631106,
+  "last_attempt_at": 1798675044.0290968,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -636,6 +636,35 @@
       "playback": {
         "stage": "decoded_sample",
         "checked_at": 1798535313.928395
+      }
+    },
+    {
+      "name": "闪电",
+      "urls": [
+        "https://sdzyapi.com/api.php/provide/vod/"
+      ],
+      "publication_urls": [],
+      "api_count": 1,
+      "resource_verified": true,
+      "verification": "api",
+      "origin_ids": [
+        2,
+        16,
+        18,
+        20,
+        28,
+        30,
+        32,
+        33,
+        34,
+        41
+      ],
+      "disabled": false,
+      "checked_at": 1798674672.5405836,
+      "status": "api_readable",
+      "playback": {
+        "stage": "previous_sample_not_passed",
+        "checked_at": 1798557406.2377422
       }
     },
     {
@@ -2354,9 +2383,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 67,
-    "api_hints": 33,
-    "pending_brands": 595,
+    "brands": 68,
+    "api_hints": 34,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
