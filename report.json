@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": 1798716388.0474534,
+  "generated_at": 1798803321.6714327,
   "detected_at": 1798799933.494732,
-  "health_checked_at": 1798801463.1241026,
-  "last_attempt_at": 1798801703.9330668,
+  "health_checked_at": 1798803282.5823772,
+  "last_attempt_at": 1798803562.7407107,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1590,7 +1590,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798278981.062596
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 5,
@@ -1606,7 +1606,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 6,
@@ -1622,7 +1622,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 7,
@@ -1638,7 +1638,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 8,
@@ -1653,8 +1653,8 @@
         "sites": 0,
         "reference_links": 0
       },
-      "status": "readable",
-      "checked_at": 1798365851.2955983
+      "status": "fetch_failed",
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 9,
@@ -1670,7 +1670,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 10,
@@ -1686,7 +1686,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 11,
@@ -1702,7 +1702,7 @@
         "reference_links": 0
       },
       "status": "fetch_failed",
-      "checked_at": 1798365851.2955983
+      "checked_at": 1798803282.5858357
     },
     {
       "id": 12,
@@ -2368,7 +2368,7 @@
   },
   "counts": {
     "registered_inputs": 41,
-    "readable_inputs": 29,
+    "readable_inputs": 28,
     "brands": 68,
     "api_hints": 34,
     "pending_brands": 594,
