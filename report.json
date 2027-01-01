@@ -2,9 +2,9 @@
   "schema": 1,
   "generated_at": 1798716388.0474534,
   "detected_at": 1798777977.037365,
-  "health_checked_at": 1798777901.4642394,
-  "last_attempt_at": 1798777946.3410354,
-  "last_attempt": "completed",
+  "health_checked_at": 1798779722.8349912,
+  "last_attempt_at": 1798779773.8490703,
+  "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
   "sources": [
@@ -423,26 +423,6 @@
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1798711845.4864888
-      }
-    },
-    {
-      "name": "艾旦影视",
-      "urls": [
-        "https://lovedan.net/api.php/provide/vod/"
-      ],
-      "publication_urls": [],
-      "api_count": 1,
-      "resource_verified": true,
-      "verification": "api",
-      "origin_ids": [
-        20
-      ],
-      "disabled": false,
-      "checked_at": 1798266300.7295825,
-      "status": "api_failed",
-      "playback": {
-        "stage": "previous_sample_not_passed",
-        "checked_at": 1798733853.228874
       }
     },
     {
@@ -2405,9 +2385,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 69,
-    "api_hints": 35,
-    "pending_brands": 593,
+    "brands": 68,
+    "api_hints": 34,
+    "pending_brands": 594,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
