@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798716388.0474534,
   "detected_at": 1798755897.60203,
-  "health_checked_at": 1798772477.3790731,
-  "last_attempt_at": 1798772401.2849474,
+  "health_checked_at": 1798774285.812623,
+  "last_attempt_at": 1798774244.3473988,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -1031,6 +1031,26 @@
       ],
       "disabled": false,
       "checked_at": 1798374900.0112803,
+      "status": "homepage_readable",
+      "playback": {
+        "stage": "web_unadapted",
+        "checked_at": null
+      }
+    },
+    {
+      "name": "kkys02.com",
+      "urls": [
+        "https://www.kkys02.com/"
+      ],
+      "publication_urls": [],
+      "api_count": 0,
+      "resource_verified": true,
+      "verification": "video_site",
+      "origin_ids": [
+        23
+      ],
+      "disabled": false,
+      "checked_at": 1798774270.92358,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -2383,9 +2403,9 @@
   "counts": {
     "registered_inputs": 41,
     "readable_inputs": 29,
-    "brands": 68,
+    "brands": 69,
     "api_hints": 35,
-    "pending_brands": 594,
+    "pending_brands": 593,
     "health_tested": 663,
     "playable_samples": 2,
     "stable_sources": 0
