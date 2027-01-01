@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798716388.0474534,
   "detected_at": 1798755897.60203,
-  "health_checked_at": 1798761614.7464428,
-  "last_attempt_at": 1798761404.964679,
+  "health_checked_at": 1798763432.6320648,
+  "last_attempt_at": 1798763248.1818554,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -11,7 +11,7 @@
     {
       "name": "360",
       "urls": [
-        "https://360zy.com/api.php/provide/vod/"
+        "https://360zy.com/api.php/provide/vod"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -27,8 +27,8 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1798244572.3634636,
-      "status": "api_failed",
+      "checked_at": 1798763408.5478325,
+      "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
         "checked_at": 1798557406.2377422
