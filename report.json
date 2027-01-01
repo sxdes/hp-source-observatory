@@ -2,7 +2,7 @@
   "schema": 1,
   "generated_at": 1798803321.6714327,
   "detected_at": 1798821941.293862,
-  "health_checked_at": 1798817751.323026,
+  "health_checked_at": 1798828630.730815,
   "last_attempt_at": 1798827476.0563555,
   "last_attempt": "not_due",
   "model_calls": 0,
@@ -223,7 +223,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1798222835.0749068,
+      "checked_at": 1798828626.422283,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -345,7 +345,7 @@
     {
       "name": "牛牛",
       "urls": [
-        "https://api.niuniuzy.me/api.php/provide/vod"
+        "https://api.niuniuzy.me/api.php/provide/vod/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -360,7 +360,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798222837.0575278,
+      "checked_at": 1798828628.5447803,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -756,7 +756,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798756174.3809905,
+      "checked_at": 1798828619.1714005,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -778,7 +778,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798244588.080353,
+      "checked_at": 1798828621.5864365,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -839,7 +839,7 @@
         34
       ],
       "disabled": false,
-      "checked_at": 1798756172.6239347,
+      "checked_at": 1798828616.793594,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -1254,7 +1254,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1798266315.8970826,
+      "checked_at": 1798828623.81907,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
