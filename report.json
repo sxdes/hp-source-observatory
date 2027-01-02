@@ -2,8 +2,8 @@
   "schema": 1,
   "generated_at": 1798803321.6714327,
   "detected_at": 1798843990.348089,
-  "health_checked_at": 1798848548.6823397,
-  "last_attempt_at": 1798847655.9572654,
+  "health_checked_at": 1798850365.8951685,
+  "last_attempt_at": 1798849498.9485478,
   "last_attempt": "not_due",
   "model_calls": 0,
   "execution": "HP · 国内直连 · 空闲检测",
@@ -11,7 +11,7 @@
     {
       "name": "360",
       "urls": [
-        "https://360zy.com/api.php/provide/vod"
+        "https://360zy.com/api.php/provide/vod/"
       ],
       "publication_urls": [],
       "api_count": 1,
@@ -27,7 +27,7 @@
         41
       ],
       "disabled": false,
-      "checked_at": 1798763408.5478325,
+      "checked_at": 1798850342.8361785,
       "status": "api_readable",
       "playback": {
         "stage": "previous_sample_not_passed",
@@ -87,7 +87,7 @@
         32
       ],
       "disabled": false,
-      "checked_at": 1798777884.388991,
+      "checked_at": 1798850344.1163962,
       "status": "api_readable",
       "playback": {
         "stage": "not_tested",
@@ -949,7 +949,7 @@
         21
       ],
       "disabled": false,
-      "checked_at": 1798288018.4008267,
+      "checked_at": 1798850345.9194582,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1132,7 +1132,7 @@
         22
       ],
       "disabled": false,
-      "checked_at": 1798288020.0088725,
+      "checked_at": 1798850346.8271277,
       "status": "homepage_readable",
       "playback": {
         "stage": "web_unadapted",
@@ -1878,7 +1878,7 @@
         "reference_links": 0
       },
       "status": "readable",
-      "checked_at": 1798540850.8876483
+      "checked_at": 1798850347.5180438
     },
     {
       "id": 23,
